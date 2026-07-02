@@ -1,0 +1,455 @@
+county_fips,county_name,establishments,naics
+36061,"New York County, New York",187,812111
+06037,"Los Angeles County, California",175,812111
+17031,"Cook County, Illinois",161,812111
+36059,"Nassau County, New York",146,812111
+36081,"Queens County, New York",145,812111
+36047,"Kings County, New York",127,812111
+12086,"Miami-Dade County, Florida",127,812111
+04013,"Maricopa County, Arizona",114,812111
+12011,"Broward County, Florida",106,812111
+36103,"Suffolk County, New York",101,812111
+06073,"San Diego County, California",81,812111
+53033,"King County, Washington",80,812111
+48201,"Harris County, Texas",75,812111
+12095,"Orange County, Florida",72,812111
+48439,"Tarrant County, Texas",71,812111
+12099,"Palm Beach County, Florida",69,812111
+36005,"Bronx County, New York",68,812111
+48113,"Dallas County, Texas",62,812111
+36119,"Westchester County, New York",62,812111
+12057,"Hillsborough County, Florida",62,812111
+06059,"Orange County, California",60,812111
+34023,"Middlesex County, New Jersey",59,812111
+26163,"Wayne County, Michigan",59,812111
+32003,"Clark County, Nevada",57,812111
+49035,"Salt Lake County, Utah",55,812111
+42101,"Philadelphia County, Pennsylvania",55,812111
+34003,"Bergen County, New Jersey",55,812111
+51059,"Fairfax County, Virginia",54,812111
+34025,"Monmouth County, New Jersey",53,812111
+48029,"Bexar County, Texas",52,812111
+13121,"Fulton County, Georgia",52,812111
+04019,"Pima County, Arizona",50,812111
+48453,"Travis County, Texas",47,812111
+37119,"Mecklenburg County, North Carolina",47,812111
+34013,"Essex County, New Jersey",46,812111
+15003,"Honolulu County, Hawaii",45,812111
+37183,"Wake County, North Carolina",45,812111
+48085,"Collin County, Texas",45,812111
+34029,"Ocean County, New Jersey",43,812111
+34027,"Morris County, New Jersey",43,812111
+12031,"Duval County, Florida",41,812111
+06065,"Riverside County, California",40,812111
+12103,"Pinellas County, Florida",39,812111
+25017,"Middlesex County, Massachusetts",37,812111
+17043,"DuPage County, Illinois",35,812111
+26125,"Oakland County, Michigan",34,812111
+06085,"Santa Clara County, California",34,812111
+34039,"Union County, New Jersey",34,812111
+08031,"Denver County, Colorado",34,812111
+36085,"Richmond County, New York",33,812111
+41051,"Multnomah County, Oregon",33,812111
+06001,"Alameda County, California",32,812111
+26099,"Macomb County, Michigan",31,812111
+27053,"Hennepin County, Minnesota",31,812111
+06071,"San Bernardino County, California",31,812111
+08041,"El Paso County, Colorado",30,812111
+34017,"Hudson County, New Jersey",30,812111
+34031,"Passaic County, New Jersey",30,812111
+29095,"Jackson County, Missouri",30,812111
+25025,"Suffolk County, Massachusetts",30,812111
+25009,"Essex County, Massachusetts",29,812111
+34021,"Mercer County, New Jersey",28,812111
+48121,"Denton County, Texas",28,812111
+39035,"Cuyahoga County, Ohio",28,812111
+42003,"Allegheny County, Pennsylvania",27,812111
+10003,"New Castle County, Delaware",27,812111
+39049,"Franklin County, Ohio",27,812111
+53011,"Clark County, Washington",26,812111
+34007,"Camden County, New Jersey",26,812111
+53061,"Snohomish County, Washington",26,812111
+12071,"Lee County, Florida",26,812111
+13135,"Gwinnett County, Georgia",26,812111
+42017,"Bucks County, Pennsylvania",25,812111
+24005,"Baltimore County, Maryland",25,812111
+55025,"Dane County, Wisconsin",25,812111
+17097,"Lake County, Illinois",24,812111
+12021,"Collier County, Florida",24,812111
+47037,"Davidson County, Tennessee",24,812111
+40143,"Tulsa County, Oklahoma",24,812111
+42091,"Montgomery County, Pennsylvania",24,812111
+06067,"Sacramento County, California",24,812111
+08005,"Arapahoe County, Colorado",23,812111
+42029,"Chester County, Pennsylvania",23,812111
+51107,"Loudoun County, Virginia",23,812111
+24031,"Montgomery County, Maryland",23,812111
+20091,"Johnson County, Kansas",23,812111
+09110,"Capitol Planning Region, Connecticut",23,812111
+34005,"Burlington County, New Jersey",23,812111
+13067,"Cobb County, Georgia",22,812111
+36087,"Rockland County, New York",22,812111
+29077,"Greene County, Missouri",22,812111
+40109,"Oklahoma County, Oklahoma",22,812111
+08059,"Jefferson County, Colorado",21,812111
+36029,"Erie County, New York",21,812111
+12115,"Sarasota County, Florida",21,812111
+42045,"Delaware County, Pennsylvania",21,812111
+12097,"Osceola County, Florida",21,812111
+09190,"Western Connecticut Planning Region, Connecticut",21,812111
+55079,"Milwaukee County, Wisconsin",20,812111
+24510,"Baltimore city, Maryland",20,812111
+48141,"El Paso County, Texas",20,812111
+47093,"Knox County, Tennessee",20,812111
+18097,"Marion County, Indiana",20,812111
+25021,"Norfolk County, Massachusetts",20,812111
+51153,"Prince William County, Virginia",19,812111
+49049,"Utah County, Utah",19,812111
+47187,"Williamson County, Tennessee",18,812111
+48157,"Fort Bend County, Texas",18,812111
+34035,"Somerset County, New Jersey",18,812111
+12009,"Brevard County, Florida",18,812111
+48491,"Williamson County, Texas",18,812111
+17089,"Kane County, Illinois",18,812111
+18003,"Allen County, Indiana",17,812111
+48339,"Montgomery County, Texas",17,812111
+27123,"Ramsey County, Minnesota",17,812111
+12105,"Polk County, Florida",17,812111
+16001,"Ada County, Idaho",17,812111
+12101,"Pasco County, Florida",17,812111
+31055,"Douglas County, Nebraska",17,812111
+29189,"St. Louis County, Missouri",16,812111
+34001,"Atlantic County, New Jersey",16,812111
+06075,"San Francisco County, California",16,812111
+13089,"DeKalb County, Georgia",16,812111
+08069,"Larimer County, Colorado",16,812111
+55133,"Waukesha County, Wisconsin",16,812111
+11001,"District of Columbia, District of Columbia",15,812111
+34015,"Gloucester County, New Jersey",15,812111
+45019,"Charleston County, South Carolina",15,812111
+26081,"Kent County, Michigan",15,812111
+44007,"Providence County, Rhode Island",15,812111
+05007,"Benton County, Arkansas",15,812111
+18157,"Tippecanoe County, Indiana",15,812111
+39061,"Hamilton County, Ohio",15,812111
+24003,"Anne Arundel County, Maryland",15,812111
+51013,"Arlington County, Virginia",15,812111
+06013,"Contra Costa County, California",15,812111
+45045,"Greenville County, South Carolina",15,812111
+53053,"Pierce County, Washington",15,812111
+21111,"Jefferson County, Kentucky",15,812111
+08013,"Boulder County, Colorado",14,812111
+35001,"Bernalillo County, New Mexico",14,812111
+25027,"Worcester County, Massachusetts",14,812111
+41005,"Clackamas County, Oregon",14,812111
+12117,"Seminole County, Florida",14,812111
+06019,"Fresno County, California",14,812111
+12073,"Leon County, Florida",14,812111
+47157,"Shelby County, Tennessee",14,812111
+53063,"Spokane County, Washington",14,812111
+36001,"Albany County, New York",13,812111
+36027,"Dutchess County, New York",13,812111
+01073,"Jefferson County, Alabama",13,812111
+36055,"Monroe County, New York",13,812111
+42071,"Lancaster County, Pennsylvania",13,812111
+12069,"Lake County, Florida",13,812111
+51700,"Newport News city, Virginia",13,812111
+51710,"Norfolk city, Virginia",13,812111
+18057,"Hamilton County, Indiana",13,812111
+51760,"Richmond city, Virginia",12,812111
+24033,"Prince George's County, Maryland",12,812111
+48215,"Hidalgo County, Texas",12,812111
+17197,"Will County, Illinois",12,812111
+27037,"Dakota County, Minnesota",12,812111
+34037,"Sussex County, New Jersey",12,812111
+22071,"Orleans Parish, Louisiana",12,812111
+08123,"Weld County, Colorado",12,812111
+51179,"Stafford County, Virginia",12,812111
+04025,"Yavapai County, Arizona",11,812111
+25023,"Plymouth County, Massachusetts",11,812111
+08035,"Douglas County, Colorado",11,812111
+36067,"Onondaga County, New York",11,812111
+36071,"Orange County, New York",11,812111
+24025,"Harford County, Maryland",11,812111
+25005,"Bristol County, Massachusetts",10,812111
+08001,"Adams County, Colorado",10,812111
+25013,"Hampden County, Massachusetts",10,812111
+09120,"Greater Bridgeport Planning Region, Connecticut",10,812111
+45013,"Beaufort County, South Carolina",10,812111
+19153,"Polk County, Iowa",10,812111
+06029,"Kern County, California",10,812111
+12111,"St. Lucie County, Florida",10,812111
+42133,"York County, Pennsylvania",10,812111
+12127,"Volusia County, Florida",10,812111
+37081,"Guilford County, North Carolina",10,812111
+12109,"St. Johns County, Florida",10,812111
+51810,"Virginia Beach city, Virginia",9,812111
+23005,"Cumberland County, Maine",9,812111
+33015,"Rockingham County, New Hampshire",9,812111
+13051,"Chatham County, Georgia",9,812111
+55009,"Brown County, Wisconsin",9,812111
+51087,"Henrico County, Virginia",9,812111
+22055,"Lafayette Parish, Louisiana",9,812111
+34041,"Warren County, New Jersey",9,812111
+09170,"South Central Connecticut Planning Region, Connecticut",9,812111
+29019,"Boone County, Missouri",9,812111
+39017,"Butler County, Ohio",9,812111
+26065,"Ingham County, Michigan",9,812111
+31109,"Lancaster County, Nebraska",9,812111
+12081,"Manatee County, Florida",9,812111
+45051,"Horry County, South Carolina",9,812111
+29183,"St. Charles County, Missouri",9,812111
+39041,"Delaware County, Ohio",9,812111
+06077,"San Joaquin County, California",9,812111
+04021,"Pinal County, Arizona",8,812111
+21067,"Fayette County, Kentucky",8,812111
+39153,"Summit County, Ohio",8,812111
+42013,"Blair County, Pennsylvania",8,812111
+42125,"Washington County, Pennsylvania",8,812111
+47065,"Hamilton County, Tennessee",8,812111
+22033,"East Baton Rouge Parish, Louisiana",8,812111
+12033,"Escambia County, Florida",8,812111
+12019,"Clay County, Florida",8,812111
+48303,"Lubbock County, Texas",8,812111
+24027,"Howard County, Maryland",8,812111
+18141,"St. Joseph County, Indiana",8,812111
+18089,"Lake County, Indiana",8,812111
+48423,"Smith County, Texas",8,812111
+38017,"Cass County, North Dakota",8,812111
+45079,"Richland County, South Carolina",8,812111
+41047,"Marion County, Oregon",8,812111
+36091,"Saratoga County, New York",7,812111
+55087,"Outagamie County, Wisconsin",7,812111
+37147,"Pitt County, North Carolina",7,812111
+22051,"Jefferson Parish, Louisiana",7,812111
+37129,"New Hanover County, North Carolina",7,812111
+26139,"Ottawa County, Michigan",7,812111
+34009,"Cape May County, New Jersey",7,812111
+01089,"Madison County, Alabama",7,812111
+51510,"Alexandria city, Virginia",7,812111
+44003,"Kent County, Rhode Island",7,812111
+72127,"San Juan Municipio, Puerto Rico",7,812111
+22103,"St. Tammany Parish, Louisiana",7,812111
+37051,"Cumberland County, North Carolina",7,812111
+02020,"Anchorage Municipality, Alaska",7,812111
+09180,"Southeastern Connecticut Planning Region, Connecticut",7,812111
+45015,"Berkeley County, South Carolina",7,812111
+51550,"Chesapeake city, Virginia",7,812111
+51600,"Fairfax city, Virginia",7,812111
+49005,"Cache County, Utah",7,812111
+37179,"Union County, North Carolina",7,812111
+41067,"Washington County, Oregon",6,812111
+49053,"Washington County, Utah",6,812111
+49011,"Davis County, Utah",6,812111
+04005,"Coconino County, Arizona",6,812111
+48039,"Brazoria County, Texas",6,812111
+42019,"Butler County, Pennsylvania",6,812111
+34019,"Hunterdon County, New Jersey",6,812111
+47149,"Rutherford County, Tennessee",6,812111
+48209,"Hays County, Texas",6,812111
+55059,"Kenosha County, Wisconsin",6,812111
+37071,"Gaston County, North Carolina",6,812111
+48355,"Nueces County, Texas",6,812111
+05119,"Pulaski County, Arkansas",6,812111
+13185,"Lowndes County, Georgia",6,812111
+48309,"McLennan County, Texas",6,812111
+53035,"Kitsap County, Washington",6,812111
+42079,"Luzerne County, Pennsylvania",6,812111
+37025,"Cabarrus County, North Carolina",6,812111
+29047,"Clay County, Missouri",6,812111
+12091,"Okaloosa County, Florida",6,812111
+33017,"Strafford County, New Hampshire",6,812111
+53073,"Whatcom County, Washington",6,812111
+05131,"Sebastian County, Arkansas",6,812111
+42043,"Dauphin County, Pennsylvania",6,812111
+12085,"Martin County, Florida",6,812111
+42095,"Northampton County, Pennsylvania",6,812111
+18063,"Hendricks County, Indiana",6,812111
+51085,"Hanover County, Virginia",5,812111
+12001,"Alachua County, Florida",5,812111
+51041,"Chesterfield County, Virginia",5,812111
+06053,"Monterey County, California",5,812111
+35043,"Sandoval County, New Mexico",5,812111
+51770,"Roanoke city, Virginia",5,812111
+41039,"Lane County, Oregon",5,812111
+13063,"Clayton County, Georgia",5,812111
+37133,"Onslow County, North Carolina",5,812111
+33011,"Hillsborough County, New Hampshire",5,812111
+26161,"Washtenaw County, Michigan",5,812111
+13245,"Richmond County, Georgia",5,812111
+18039,"Elkhart County, Indiana",5,812111
+18163,"Vanderburgh County, Indiana",5,812111
+34011,"Cumberland County, New Jersey",5,812111
+42069,"Lackawanna County, Pennsylvania",5,812111
+17111,"McHenry County, Illinois",5,812111
+55063,"La Crosse County, Wisconsin",5,812111
+09140,"Naugatuck Valley Planning Region, Connecticut",5,812111
+39085,"Lake County, Ohio",5,812111
+37063,"Durham County, North Carolina",5,812111
+26077,"Kalamazoo County, Michigan",5,812111
+06087,"Santa Cruz County, California",5,812111
+13073,"Columbia County, Georgia",5,812111
+13223,"Paulding County, Georgia",5,812111
+28089,"Madison County, Mississippi",5,812111
+40031,"Comanche County, Oklahoma",5,812111
+12017,"Citrus County, Florida",5,812111
+04027,"Yuma County, Arizona",5,812111
+42011,"Berks County, Pennsylvania",5,812111
+42007,"Beaver County, Pennsylvania",5,812111
+28047,"Harrison County, Mississippi",5,812111
+06061,"Placer County, California",5,812111
+02090,"Fairbanks North Star Borough, Alaska",5,812111
+12015,"Charlotte County, Florida",5,812111
+13139,"Hall County, Georgia",5,812111
+47165,"Sumner County, Tennessee",5,812111
+13117,"Forsyth County, Georgia",5,812111
+51610,"Falls Church city, Virginia",5,812111
+27163,"Washington County, Minnesota",5,812111
+48091,"Comal County, Texas",5,812111
+27145,"Stearns County, Minnesota",5,812111
+17161,"Rock Island County, Illinois",5,812111
+17167,"Sangamon County, Illinois",5,812111
+06111,"Ventura County, California",5,812111
+41017,"Deschutes County, Oregon",5,812111
+46103,"Pennington County, South Dakota",4,812111
+51177,"Spotsylvania County, Virginia",4,812111
+24021,"Frederick County, Maryland",4,812111
+08077,"Mesa County, Colorado",4,812111
+49021,"Iron County, Utah",4,812111
+30063,"Missoula County, Montana",4,812111
+21093,"Hardin County, Kentucky",4,812111
+42027,"Centre County, Pennsylvania",4,812111
+49057,"Weber County, Utah",4,812111
+01097,"Mobile County, Alabama",4,812111
+26121,"Muskegon County, Michigan",4,812111
+37097,"Iredell County, North Carolina",4,812111
+13057,"Cherokee County, Georgia",4,812111
+17119,"Madison County, Illinois",4,812111
+45035,"Dorchester County, South Carolina",4,812111
+29165,"Platte County, Missouri",4,812111
+04015,"Mohave County, Arizona",4,812111
+26145,"Saginaw County, Michigan",4,812111
+55035,"Eau Claire County, Wisconsin",4,812111
+39113,"Montgomery County, Ohio",4,812111
+36079,"Putnam County, New York",4,812111
+20173,"Sedgwick County, Kansas",4,812111
+30111,"Yellowstone County, Montana",4,812111
+13077,"Coweta County, Georgia",4,812111
+32031,"Washoe County, Nevada",4,812111
+27003,"Anoka County, Minnesota",4,812111
+12053,"Hernando County, Florida",4,812111
+12113,"Santa Rosa County, Florida",4,812111
+55101,"Racine County, Wisconsin",4,812111
+01125,"Tuscaloosa County, Alabama",4,812111
+42049,"Erie County, Pennsylvania",4,812111
+16027,"Canyon County, Idaho",4,812111
+19049,"Dallas County, Iowa",4,812111
+06041,"Marin County, California",4,812111
+42107,"Schuylkill County, Pennsylvania",4,812111
+42077,"Lehigh County, Pennsylvania",4,812111
+01101,"Montgomery County, Alabama",4,812111
+37035,"Catawba County, North Carolina",4,812111
+18105,"Monroe County, Indiana",4,812111
+39093,"Lorain County, Ohio",4,812111
+48441,"Taylor County, Texas",4,812111
+08107,"Routt County, Colorado",4,812111
+48367,"Parker County, Texas",4,812111
+39151,"Stark County, Ohio",4,812111
+29071,"Franklin County, Missouri",4,812111
+39165,"Warren County, Ohio",4,812111
+48027,"Bell County, Texas",4,812111
+20045,"Douglas County, Kansas",4,812111
+45083,"Spartanburg County, South Carolina",4,812111
+29101,"Johnson County, Missouri",4,812111
+42041,"Cumberland County, Pennsylvania",4,812111
+17093,"Kendall County, Illinois",4,812111
+18019,"Clark County, Indiana",4,812111
+51660,"Harrisonburg city, Virginia",4,812111
+51680,"Lynchburg city, Virginia",4,812111
+27139,"Scott County, Minnesota",4,812111
+45091,"York County, South Carolina",4,812111
+24045,"Wicomico County, Maryland",3,812111
+55105,"Rock County, Wisconsin",3,812111
+20209,"Wyandotte County, Kansas",3,812111
+55111,"Sauk County, Wisconsin",3,812111
+10005,"Sussex County, Delaware",3,812111
+48485,"Wichita County, Texas",3,812111
+55073,"Marathon County, Wisconsin",3,812111
+06081,"San Mateo County, California",3,812111
+48061,"Cameron County, Texas",3,812111
+53005,"Benton County, Washington",3,812111
+08014,"Broomfield County, Colorado",3,812111
+36007,"Broome County, New York",3,812111
+39159,"Union County, Ohio",3,812111
+51840,"Winchester city, Virginia",3,812111
+48041,"Brazos County, Texas",3,812111
+04023,"Santa Cruz County, Arizona",3,812111
+33013,"Merrimack County, New Hampshire",3,812111
+17037,"DeKalb County, Illinois",3,812111
+35013,"Doña Ana County, New Mexico",3,812111
+13059,"Clarke County, Georgia",3,812111
+23031,"York County, Maine",3,812111
+23019,"Penobscot County, Maine",3,812111
+48003,"Andrews County, Texas",3,812111
+19163,"Scott County, Iowa",3,812111
+53067,"Thurston County, Washington",3,812111
+19103,"Johnson County, Iowa",3,812111
+47189,"Wilson County, Tennessee",3,812111
+27019,"Carver County, Minnesota",3,812111
+13151,"Henry County, Georgia",3,812111
+13153,"Houston County, Georgia",3,812111
+54061,"Monongalia County, West Virginia",3,812111
+35049,"Santa Fe County, New Mexico",3,812111
+37067,"Forsyth County, North Carolina",3,812111
+22019,"Calcasieu Parish, Louisiana",3,812111
+28121,"Rankin County, Mississippi",3,812111
+22017,"Caddo Parish, Louisiana",3,812111
+06097,"Sonoma County, California",3,812111
+01069,"Houston County, Alabama",3,812111
+41003,"Benton County, Oregon",3,812111
+48139,"Ellis County, Texas",3,812111
+44005,"Newport County, Rhode Island",3,812111
+42129,"Westmoreland County, Pennsylvania",3,812111
+54039,"Kanawha County, West Virginia",3,812111
+01003,"Baldwin County, Alabama",3,812111
+55097,"Portage County, Wisconsin",3,812111
+66160,"Tamuning Municipality, Guam",3,812111
+06099,"Stanislaus County, California",3,812111
+55089,"Ozaukee County, Wisconsin",3,812111
+42073,"Lawrence County, Pennsylvania",3,812111
+30029,"Flathead County, Montana",3,812111
+05143,"Washington County, Arkansas",3,812111
+42089,"Monroe County, Pennsylvania",3,812111
+22073,"Ouachita Parish, Louisiana",3,812111
+48259,"Kendall County, Texas",3,812111
+28033,"DeSoto County, Mississippi",3,812111
+16019,"Bonneville County, Idaho",3,812111
+01113,"Russell County, Alabama",3,812111
+37021,"Buncombe County, North Carolina",3,812111
+48397,"Rockwall County, Texas",3,812111
+08117,"Summit County, Colorado",3,812111
+48251,"Johnson County, Texas",3,812111
+38035,"Grand Forks County, North Dakota",3,812111
+54011,"Cabell County, West Virginia",3,812111
+39173,"Wood County, Ohio",3,812111
+45063,"Lexington County, South Carolina",3,812111
+48231,"Hunt County, Texas",3,812111
+15001,"Hawaii County, Hawaii",3,812111
+38015,"Burleigh County, North Dakota",3,812111
+48497,"Wise County, Texas",3,812111
+31079,"Hall County, Nebraska",3,812111
+37101,"Johnston County, North Carolina",3,812111
+18081,"Johnson County, Indiana",3,812111
+37109,"Lincoln County, North Carolina",3,812111
+55131,"Washington County, Wisconsin",3,812111
+55139,"Winnebago County, Wisconsin",3,812111
+47011,"Bradley County, Tennessee",3,812111
+50007,"Chittenden County, Vermont",3,812111
+12083,"Marion County, Florida",3,812111
+45007,"Anderson County, South Carolina",3,812111
+06079,"San Luis Obispo County, California",3,812111
+37159,"Rowan County, North Carolina",3,812111
+29097,"Jasper County, Missouri",3,812111
+39045,"Fairfield County, Ohio",3,812111
+41053,"Polk County, Oregon",3,812111
+06107,"Tulare County, California",3,812111

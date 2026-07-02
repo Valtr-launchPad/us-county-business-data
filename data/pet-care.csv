@@ -1,0 +1,1237 @@
+county_fips,county_name,establishments,naics
+06037,"Los Angeles County, California",685,812910
+04013,"Maricopa County, Arizona",365,812910
+17031,"Cook County, Illinois",342,812910
+06073,"San Diego County, California",303,812910
+48201,"Harris County, Texas",263,812910
+06059,"Orange County, California",247,812910
+53033,"King County, Washington",217,812910
+12086,"Miami-Dade County, Florida",193,812910
+25017,"Middlesex County, Massachusetts",166,812910
+32003,"Clark County, Nevada",166,812910
+12099,"Palm Beach County, Florida",162,812910
+12011,"Broward County, Florida",158,812910
+36061,"New York County, New York",158,812910
+06065,"Riverside County, California",154,812910
+48453,"Travis County, Texas",153,812910
+48113,"Dallas County, Texas",150,812910
+36103,"Suffolk County, New York",144,812910
+48439,"Tarrant County, Texas",142,812910
+12057,"Hillsborough County, Florida",137,812910
+37183,"Wake County, North Carolina",126,812910
+48029,"Bexar County, Texas",123,812910
+36047,"Kings County, New York",122,812910
+42003,"Allegheny County, Pennsylvania",121,812910
+49035,"Salt Lake County, Utah",120,812910
+12095,"Orange County, Florida",118,812910
+26125,"Oakland County, Michigan",114,812910
+37119,"Mecklenburg County, North Carolina",114,812910
+48085,"Collin County, Texas",111,812910
+13121,"Fulton County, Georgia",108,812910
+12103,"Pinellas County, Florida",105,812910
+09110,"Capitol Planning Region, Connecticut",104,812910
+27053,"Hennepin County, Minnesota",103,812910
+25009,"Essex County, Massachusetts",101,812910
+17043,"DuPage County, Illinois",100,812910
+48121,"Denton County, Texas",99,812910
+06013,"Contra Costa County, California",97,812910
+34003,"Bergen County, New Jersey",97,812910
+36029,"Erie County, New York",97,812910
+42091,"Montgomery County, Pennsylvania",97,812910
+36059,"Nassau County, New York",94,812910
+39049,"Franklin County, Ohio",94,812910
+06071,"San Bernardino County, California",93,812910
+25021,"Norfolk County, Massachusetts",93,812910
+06085,"Santa Clara County, California",92,812910
+08041,"El Paso County, Colorado",92,812910
+51059,"Fairfax County, Virginia",92,812910
+53061,"Snohomish County, Washington",92,812910
+25027,"Worcester County, Massachusetts",87,812910
+04019,"Pima County, Arizona",85,812910
+17097,"Lake County, Illinois",85,812910
+39035,"Cuyahoga County, Ohio",84,812910
+06075,"San Francisco County, California",83,812910
+53053,"Pierce County, Washington",82,812910
+08005,"Arapahoe County, Colorado",81,812910
+40109,"Oklahoma County, Oklahoma",80,812910
+41051,"Multnomah County, Oregon",80,812910
+06001,"Alameda County, California",77,812910
+25023,"Plymouth County, Massachusetts",77,812910
+13067,"Cobb County, Georgia",76,812910
+29189,"St. Louis County, Missouri",76,812910
+33015,"Rockingham County, New Hampshire",76,812910
+36119,"Westchester County, New York",76,812910
+55025,"Dane County, Wisconsin",76,812910
+06067,"Sacramento County, California",75,812910
+06111,"Ventura County, California",74,812910
+12031,"Duval County, Florida",73,812910
+12071,"Lee County, Florida",73,812910
+08059,"Jefferson County, Colorado",72,812910
+24031,"Montgomery County, Maryland",72,812910
+48491,"Williamson County, Texas",72,812910
+08031,"Denver County, Colorado",71,812910
+36081,"Queens County, New York",71,812910
+42029,"Chester County, Pennsylvania",71,812910
+16001,"Ada County, Idaho",69,812910
+06097,"Sonoma County, California",68,812910
+34025,"Monmouth County, New Jersey",68,812910
+06081,"San Mateo County, California",67,812910
+20091,"Johnson County, Kansas",67,812910
+48339,"Montgomery County, Texas",67,812910
+09190,"Western Connecticut Planning Region, Connecticut",66,812910
+42101,"Philadelphia County, Pennsylvania",66,812910
+47037,"Davidson County, Tennessee",66,812910
+12009,"Brevard County, Florida",65,812910
+12117,"Seminole County, Florida",64,812910
+25005,"Bristol County, Massachusetts",64,812910
+17197,"Will County, Illinois",63,812910
+18097,"Marion County, Indiana",62,812910
+34027,"Morris County, New Jersey",62,812910
+24003,"Anne Arundel County, Maryland",61,812910
+39061,"Hamilton County, Ohio",61,812910
+08035,"Douglas County, Colorado",60,812910
+12127,"Volusia County, Florida",60,812910
+41067,"Washington County, Oregon",60,812910
+13135,"Gwinnett County, Georgia",59,812910
+19153,"Polk County, Iowa",59,812910
+25025,"Suffolk County, Massachusetts",59,812910
+33011,"Hillsborough County, New Hampshire",59,812910
+26163,"Wayne County, Michigan",58,812910
+12101,"Pasco County, Florida",57,812910
+26099,"Macomb County, Michigan",57,812910
+51810,"Virginia Beach city, Virginia",57,812910
+53063,"Spokane County, Washington",57,812910
+23005,"Cumberland County, Maine",56,812910
+36055,"Monroe County, New York",56,812910
+44007,"Providence County, Rhode Island",56,812910
+17111,"McHenry County, Illinois",55,812910
+40143,"Tulsa County, Oklahoma",55,812910
+55079,"Milwaukee County, Wisconsin",55,812910
+41005,"Clackamas County, Oregon",54,812910
+45019,"Charleston County, South Carolina",54,812910
+12115,"Sarasota County, Florida",53,812910
+13089,"DeKalb County, Georgia",52,812910
+21111,"Jefferson County, Kentucky",52,812910
+47093,"Knox County, Tennessee",52,812910
+48141,"El Paso County, Texas",52,812910
+48157,"Fort Bend County, Texas",52,812910
+55133,"Waukesha County, Wisconsin",52,812910
+42017,"Bucks County, Pennsylvania",51,812910
+49049,"Utah County, Utah",51,812910
+08123,"Weld County, Colorado",50,812910
+36067,"Onondaga County, New York",50,812910
+45045,"Greenville County, South Carolina",50,812910
+51107,"Loudoun County, Virginia",50,812910
+24005,"Baltimore County, Maryland",49,812910
+26081,"Kent County, Michigan",49,812910
+29095,"Jackson County, Missouri",49,812910
+20173,"Sedgwick County, Kansas",48,812910
+08013,"Boulder County, Colorado",47,812910
+29183,"St. Charles County, Missouri",47,812910
+32031,"Washoe County, Nevada",47,812910
+34029,"Ocean County, New Jersey",47,812910
+09170,"South Central Connecticut Planning Region, Connecticut",46,812910
+17089,"Kane County, Illinois",46,812910
+53011,"Clark County, Washington",45,812910
+18057,"Hamilton County, Indiana",44,812910
+39153,"Summit County, Ohio",44,812910
+42071,"Lancaster County, Pennsylvania",44,812910
+45051,"Horry County, South Carolina",44,812910
+06019,"Fresno County, California",43,812910
+31055,"Douglas County, Nebraska",43,812910
+34017,"Hudson County, New Jersey",43,812910
+37021,"Buncombe County, North Carolina",43,812910
+09140,"Naugatuck Valley Planning Region, Connecticut",42,812910
+11001,"District of Columbia, District of Columbia",42,812910
+34023,"Middlesex County, New Jersey",42,812910
+01073,"Jefferson County, Alabama",41,812910
+06041,"Marin County, California",41,812910
+08069,"Larimer County, Colorado",41,812910
+12105,"Polk County, Florida",41,812910
+12083,"Marion County, Florida",40,812910
+34005,"Burlington County, New Jersey",40,812910
+42133,"York County, Pennsylvania",40,812910
+49011,"Davis County, Utah",40,812910
+25001,"Barnstable County, Massachusetts",39,812910
+27003,"Anoka County, Minnesota",39,812910
+34013,"Essex County, New Jersey",39,812910
+12069,"Lake County, Florida",38,812910
+35001,"Bernalillo County, New Mexico",38,812910
+51087,"Henrico County, Virginia",38,812910
+06083,"Santa Barbara County, California",37,812910
+12021,"Collier County, Florida",37,812910
+15003,"Honolulu County, Hawaii",37,812910
+27037,"Dakota County, Minnesota",37,812910
+34039,"Union County, New Jersey",37,812910
+12109,"St. Johns County, Florida",36,812910
+42129,"Westmoreland County, Pennsylvania",36,812910
+37067,"Forsyth County, North Carolina",35,812910
+39113,"Montgomery County, Ohio",35,812910
+41017,"Deschutes County, Oregon",35,812910
+41039,"Lane County, Oregon",35,812910
+47157,"Shelby County, Tennessee",35,812910
+04021,"Pinal County, Arizona",34,812910
+26161,"Washtenaw County, Michigan",34,812910
+34007,"Camden County, New Jersey",34,812910
+37097,"Iredell County, North Carolina",34,812910
+48027,"Bell County, Texas",34,812910
+01003,"Baldwin County, Alabama",33,812910
+08001,"Adams County, Colorado",33,812910
+12081,"Manatee County, Florida",33,812910
+13057,"Cherokee County, Georgia",33,812910
+31109,"Lancaster County, Nebraska",33,812910
+34021,"Mercer County, New Jersey",33,812910
+37081,"Guilford County, North Carolina",33,812910
+01089,"Madison County, Alabama",32,812910
+18003,"Allen County, Indiana",32,812910
+34031,"Passaic County, New Jersey",32,812910
+37129,"New Hanover County, North Carolina",32,812910
+37179,"Union County, North Carolina",32,812910
+39095,"Lucas County, Ohio",32,812910
+40027,"Cleveland County, Oklahoma",32,812910
+45079,"Richland County, South Carolina",32,812910
+47065,"Hamilton County, Tennessee",32,812910
+51041,"Chesterfield County, Virginia",32,812910
+09180,"Southeastern Connecticut Planning Region, Connecticut",31,812910
+12097,"Osceola County, Florida",31,812910
+24027,"Howard County, Maryland",31,812910
+45083,"Spartanburg County, South Carolina",31,812910
+53067,"Thurston County, Washington",31,812910
+05007,"Benton County, Arkansas",30,812910
+06061,"Placer County, California",30,812910
+10003,"New Castle County, Delaware",30,812910
+29077,"Greene County, Missouri",30,812910
+36001,"Albany County, New York",30,812910
+36071,"Orange County, New York",30,812910
+36091,"Saratoga County, New York",30,812910
+42045,"Delaware County, Pennsylvania",30,812910
+51153,"Prince William County, Virginia",30,812910
+04025,"Yavapai County, Arizona",29,812910
+06079,"San Luis Obispo County, California",29,812910
+12061,"Indian River County, Florida",29,812910
+13117,"Forsyth County, Georgia",29,812910
+19113,"Linn County, Iowa",29,812910
+24033,"Prince George's County, Maryland",29,812910
+27123,"Ramsey County, Minnesota",29,812910
+27163,"Washington County, Minnesota",29,812910
+29099,"Jefferson County, Missouri",29,812910
+37063,"Durham County, North Carolina",29,812910
+39041,"Delaware County, Ohio",29,812910
+42041,"Cumberland County, Pennsylvania",29,812910
+45063,"Lexington County, South Carolina",29,812910
+53073,"Whatcom County, Washington",29,812910
+02020,"Anchorage Municipality, Alaska",28,812910
+05119,"Pulaski County, Arkansas",28,812910
+26077,"Kalamazoo County, Michigan",28,812910
+39151,"Stark County, Ohio",28,812910
+06077,"San Joaquin County, California",27,812910
+06099,"Stanislaus County, California",27,812910
+36027,"Dutchess County, New York",27,812910
+42011,"Berks County, Pennsylvania",27,812910
+48167,"Galveston County, Texas",27,812910
+48209,"Hays County, Texas",27,812910
+53035,"Kitsap County, Washington",27,812910
+06029,"Kern County, California",26,812910
+09120,"Greater Bridgeport Planning Region, Connecticut",26,812910
+09130,"Lower Connecticut River Valley Planning Region, Connecticut",26,812910
+23019,"Penobscot County, Maine",26,812910
+34015,"Gloucester County, New Jersey",26,812910
+36079,"Putnam County, New York",26,812910
+38017,"Cass County, North Dakota",26,812910
+41047,"Marion County, Oregon",26,812910
+42125,"Washington County, Pennsylvania",26,812910
+44003,"Kent County, Rhode Island",26,812910
+47149,"Rutherford County, Tennessee",26,812910
+48091,"Comal County, Texas",26,812910
+01097,"Mobile County, Alabama",25,812910
+12085,"Martin County, Florida",25,812910
+22033,"East Baton Rouge Parish, Louisiana",25,812910
+23031,"York County, Maine",25,812910
+24025,"Harford County, Maryland",25,812910
+26093,"Livingston County, Michigan",25,812910
+37133,"Onslow County, North Carolina",25,812910
+39017,"Butler County, Ohio",25,812910
+42077,"Lehigh County, Pennsylvania",25,812910
+42079,"Luzerne County, Pennsylvania",25,812910
+48303,"Lubbock County, Texas",25,812910
+51510,"Alexandria city, Virginia",25,812910
+12053,"Hernando County, Florida",24,812910
+13051,"Chatham County, Georgia",24,812910
+42043,"Dauphin County, Pennsylvania",24,812910
+48039,"Brazoria County, Texas",24,812910
+01117,"Shelby County, Alabama",23,812910
+05143,"Washington County, Arkansas",23,812910
+12073,"Leon County, Florida",23,812910
+17201,"Winnebago County, Illinois",23,812910
+18163,"Vanderburgh County, Indiana",23,812910
+22071,"Orleans Parish, Louisiana",23,812910
+24510,"Baltimore city, Maryland",23,812910
+25013,"Hampden County, Massachusetts",23,812910
+26065,"Ingham County, Michigan",23,812910
+26139,"Ottawa County, Michigan",23,812910
+30111,"Yellowstone County, Montana",23,812910
+36087,"Rockland County, New York",23,812910
+39103,"Medina County, Ohio",23,812910
+45007,"Anderson County, South Carolina",23,812910
+45091,"York County, South Carolina",23,812910
+50007,"Chittenden County, Vermont",23,812910
+17119,"Madison County, Illinois",22,812910
+21067,"Fayette County, Kentucky",22,812910
+24013,"Carroll County, Maryland",22,812910
+27139,"Scott County, Minnesota",22,812910
+29047,"Clay County, Missouri",22,812910
+29510,"St. Louis city, Missouri",22,812910
+30031,"Gallatin County, Montana",22,812910
+35049,"Santa Fe County, New Mexico",22,812910
+39165,"Warren County, Ohio",22,812910
+48187,"Guadalupe County, Texas",22,812910
+49053,"Washington County, Utah",22,812910
+55087,"Outagamie County, Wisconsin",22,812910
+06087,"Santa Cruz County, California",21,812910
+06095,"Solano County, California",21,812910
+12015,"Charlotte County, Florida",21,812910
+12111,"St. Lucie County, Florida",21,812910
+16027,"Canyon County, Idaho",21,812910
+22055,"Lafayette Parish, Louisiana",21,812910
+24021,"Frederick County, Maryland",21,812910
+34001,"Atlantic County, New Jersey",21,812910
+34019,"Hunterdon County, New Jersey",21,812910
+35013,"Doña Ana County, New Mexico",21,812910
+42049,"Erie County, Pennsylvania",21,812910
+47187,"Williamson County, Tennessee",21,812910
+48329,"Midland County, Texas",21,812910
+48367,"Parker County, Texas",21,812910
+51179,"Stafford County, Virginia",21,812910
+53005,"Benton County, Washington",21,812910
+55059,"Kenosha County, Wisconsin",21,812910
+27109,"Olmsted County, Minnesota",20,812910
+37125,"Moore County, North Carolina",20,812910
+37135,"Orange County, North Carolina",20,812910
+39093,"Lorain County, Ohio",20,812910
+44009,"Washington County, Rhode Island",20,812910
+48355,"Nueces County, Texas",20,812910
+48397,"Rockwall County, Texas",20,812910
+55009,"Brown County, Wisconsin",20,812910
+12001,"Alachua County, Florida",19,812910
+12091,"Okaloosa County, Florida",19,812910
+16055,"Kootenai County, Idaho",19,812910
+17167,"Sangamon County, Illinois",19,812910
+18157,"Tippecanoe County, Indiana",19,812910
+26049,"Genesee County, Michigan",19,812910
+37025,"Cabarrus County, North Carolina",19,812910
+39055,"Geauga County, Ohio",19,812910
+39085,"Lake County, Ohio",19,812910
+39155,"Trumbull County, Ohio",19,812910
+45013,"Beaufort County, South Carolina",19,812910
+45015,"Berkeley County, South Carolina",19,812910
+48215,"Hidalgo County, Texas",19,812910
+51013,"Arlington County, Virginia",19,812910
+55139,"Winnebago County, Wisconsin",19,812910
+06007,"Butte County, California",18,812910
+10005,"Sussex County, Delaware",18,812910
+17113,"McLean County, Illinois",18,812910
+18081,"Johnson County, Indiana",18,812910
+25015,"Hampshire County, Massachusetts",18,812910
+27137,"St. Louis County, Minnesota",18,812910
+33013,"Merrimack County, New Hampshire",18,812910
+36005,"Bronx County, New York",18,812910
+36085,"Richmond County, New York",18,812910
+37101,"Johnston County, North Carolina",18,812910
+39025,"Clermont County, Ohio",18,812910
+48309,"McLennan County, Texas",18,812910
+48381,"Randall County, Texas",18,812910
+49057,"Weber County, Utah",18,812910
+55089,"Ozaukee County, Wisconsin",18,812910
+55131,"Washington County, Wisconsin",18,812910
+08077,"Mesa County, Colorado",17,812910
+10001,"Kent County, Delaware",17,812910
+17093,"Kendall County, Illinois",17,812910
+17163,"St. Clair County, Illinois",17,812910
+18063,"Hendricks County, Indiana",17,812910
+22103,"St. Tammany Parish, Louisiana",17,812910
+31153,"Sarpy County, Nebraska",17,812910
+34035,"Somerset County, New Jersey",17,812910
+34037,"Sussex County, New Jersey",17,812910
+36111,"Ulster County, New York",17,812910
+37071,"Gaston County, North Carolina",17,812910
+37089,"Henderson County, North Carolina",17,812910
+39089,"Licking County, Ohio",17,812910
+41029,"Jackson County, Oregon",17,812910
+42019,"Butler County, Pennsylvania",17,812910
+47179,"Washington County, Tennessee",17,812910
+47189,"Wilson County, Tennessee",17,812910
+48139,"Ellis County, Texas",17,812910
+51085,"Hanover County, Virginia",17,812910
+54039,"Kanawha County, West Virginia",17,812910
+06017,"El Dorado County, California",16,812910
+06053,"Monterey County, California",16,812910
+06089,"Shasta County, California",16,812910
+12019,"Clay County, Florida",16,812910
+13113,"Fayette County, Georgia",16,812910
+18105,"Monroe County, Indiana",16,812910
+18127,"Porter County, Indiana",16,812910
+22073,"Ouachita Parish, Louisiana",16,812910
+25003,"Berkshire County, Massachusetts",16,812910
+33017,"Strafford County, New Hampshire",16,812910
+37019,"Brunswick County, North Carolina",16,812910
+38015,"Burleigh County, North Dakota",16,812910
+45003,"Aiken County, South Carolina",16,812910
+46099,"Minnehaha County, South Dakota",16,812910
+47165,"Sumner County, Tennessee",16,812910
+51550,"Chesapeake city, Virginia",16,812910
+51700,"Newport News city, Virginia",16,812910
+55105,"Rock County, Wisconsin",16,812910
+02170,"Matanuska-Susitna Borough, Alaska",15,812910
+06055,"Napa County, California",15,812910
+08037,"Eagle County, Colorado",15,812910
+13215,"Muscogee County, Georgia",15,812910
+17099,"LaSalle County, Illinois",15,812910
+18039,"Elkhart County, Indiana",15,812910
+22017,"Caddo Parish, Louisiana",15,812910
+26087,"Lapeer County, Michigan",15,812910
+26121,"Muskegon County, Michigan",15,812910
+37147,"Pitt County, North Carolina",15,812910
+42095,"Northampton County, Pennsylvania",15,812910
+47125,"Montgomery County, Tennessee",15,812910
+53057,"Skagit County, Washington",15,812910
+55109,"St. Croix County, Wisconsin",15,812910
+04027,"Yuma County, Arizona",14,812910
+09160,"Northwest Hills Planning Region, Connecticut",14,812910
+12005,"Bay County, Florida",14,812910
+12035,"Flagler County, Florida",14,812910
+13073,"Columbia County, Georgia",14,812910
+26021,"Berrien County, Michigan",14,812910
+27171,"Wright County, Minnesota",14,812910
+29019,"Boone County, Missouri",14,812910
+36075,"Oswego County, New York",14,812910
+37051,"Cumberland County, North Carolina",14,812910
+39057,"Greene County, Ohio",14,812910
+39099,"Mahoning County, Ohio",14,812910
+42069,"Lackawanna County, Pennsylvania",14,812910
+44001,"Bristol County, Rhode Island",14,812910
+47009,"Blount County, Tennessee",14,812910
+48041,"Brazos County, Texas",14,812910
+49043,"Summit County, Utah",14,812910
+51710,"Norfolk city, Virginia",14,812910
+55039,"Fond du Lac County, Wisconsin",14,812910
+56021,"Laramie County, Wyoming",14,812910
+04003,"Cochise County, Arizona",13,812910
+05045,"Faulkner County, Arkansas",13,812910
+05125,"Saline County, Arkansas",13,812910
+12113,"Santa Rosa County, Florida",13,812910
+13139,"Hall County, Georgia",13,812910
+13245,"Richmond County, Georgia",13,812910
+13297,"Walton County, Georgia",13,812910
+18089,"Lake County, Indiana",13,812910
+19049,"Dallas County, Iowa",13,812910
+19103,"Johnson County, Iowa",13,812910
+21015,"Boone County, Kentucky",13,812910
+24045,"Wicomico County, Maryland",13,812910
+27019,"Carver County, Minnesota",13,812910
+28047,"Harrison County, Mississippi",13,812910
+29097,"Jasper County, Missouri",13,812910
+34041,"Warren County, New Jersey",13,812910
+36117,"Wayne County, New York",13,812910
+37035,"Catawba County, North Carolina",13,812910
+39133,"Portage County, Ohio",13,812910
+42007,"Beaver County, Pennsylvania",13,812910
+47105,"Loudon County, Tennessee",13,812910
+48251,"Johnson County, Texas",13,812910
+51061,"Fauquier County, Virginia",13,812910
+51095,"James City County, Virginia",13,812910
+01069,"Houston County, Alabama",12,812910
+01081,"Lee County, Alabama",12,812910
+01125,"Tuscaloosa County, Alabama",12,812910
+02122,"Kenai Peninsula Borough, Alaska",12,812910
+08067,"La Plata County, Colorado",12,812910
+12017,"Citrus County, Florida",12,812910
+12033,"Escambia County, Florida",12,812910
+12089,"Nassau County, Florida",12,812910
+19163,"Scott County, Iowa",12,812910
+21093,"Hardin County, Kentucky",12,812910
+22051,"Jefferson Parish, Louisiana",12,812910
+23011,"Kennebec County, Maine",12,812910
+29071,"Franklin County, Missouri",12,812910
+29165,"Platte County, Missouri",12,812910
+30029,"Flathead County, Montana",12,812910
+30063,"Missoula County, Montana",12,812910
+34009,"Cape May County, New Jersey",12,812910
+35043,"Sandoval County, New Mexico",12,812910
+36007,"Broome County, New York",12,812910
+36065,"Oneida County, New York",12,812910
+37057,"Davidson County, North Carolina",12,812910
+39023,"Clark County, Ohio",12,812910
+44005,"Newport County, Rhode Island",12,812910
+45035,"Dorchester County, South Carolina",12,812910
+46103,"Pennington County, South Dakota",12,812910
+48183,"Gregg County, Texas",12,812910
+48423,"Smith County, Texas",12,812910
+49005,"Cache County, Utah",12,812910
+51177,"Spotsylvania County, Virginia",12,812910
+55035,"Eau Claire County, Wisconsin",12,812910
+55063,"La Crosse County, Wisconsin",12,812910
+55101,"Racine County, Wisconsin",12,812910
+05051,"Garland County, Arkansas",11,812910
+06107,"Tulare County, California",11,812910
+06113,"Yolo County, California",11,812910
+08014,"Broomfield County, Colorado",11,812910
+12087,"Monroe County, Florida",11,812910
+12131,"Walton County, Florida",11,812910
+16019,"Bonneville County, Idaho",11,812910
+17019,"Champaign County, Illinois",11,812910
+17161,"Rock Island County, Illinois",11,812910
+18167,"Vigo County, Indiana",11,812910
+19193,"Woodbury County, Iowa",11,812910
+20177,"Shawnee County, Kansas",11,812910
+23027,"Waldo County, Maine",11,812910
+24009,"Calvert County, Maryland",11,812910
+24017,"Charles County, Maryland",11,812910
+26005,"Allegan County, Michigan",11,812910
+26055,"Grand Traverse County, Michigan",11,812910
+26145,"Saginaw County, Michigan",11,812910
+27027,"Clay County, Minnesota",11,812910
+27141,"Sherburne County, Minnesota",11,812910
+30013,"Cascade County, Montana",11,812910
+33005,"Cheshire County, New Hampshire",11,812910
+42055,"Franklin County, Pennsylvania",11,812910
+42085,"Mercer County, Pennsylvania",11,812910
+42089,"Monroe County, Pennsylvania",11,812910
+47119,"Maury County, Tennessee",11,812910
+48061,"Cameron County, Texas",11,812910
+48181,"Grayson County, Texas",11,812910
+48245,"Jefferson County, Texas",11,812910
+51760,"Richmond city, Virginia",11,812910
+54003,"Berkeley County, West Virginia",11,812910
+56025,"Natrona County, Wyoming",11,812910
+72127,"San Juan Municipio, Puerto Rico",11,812910
+01115,"St. Clair County, Alabama",10,812910
+04015,"Mohave County, Arizona",10,812910
+05031,"Craighead County, Arkansas",10,812910
+06023,"Humboldt County, California",10,812910
+08085,"Montrose County, Colorado",10,812910
+08107,"Routt County, Colorado",10,812910
+13151,"Henry County, Georgia",10,812910
+13153,"Houston County, Georgia",10,812910
+17037,"DeKalb County, Illinois",10,812910
+17143,"Peoria County, Illinois",10,812910
+17179,"Tazewell County, Illinois",10,812910
+24043,"Washington County, Maryland",10,812910
+29037,"Cass County, Missouri",10,812910
+33001,"Belknap County, New Hampshire",10,812910
+35045,"San Juan County, New Mexico",10,812910
+36109,"Tompkins County, New York",10,812910
+37001,"Alamance County, North Carolina",10,812910
+37037,"Chatham County, North Carolina",10,812910
+37045,"Cleveland County, North Carolina",10,812910
+37109,"Lincoln County, North Carolina",10,812910
+37159,"Rowan County, North Carolina",10,812910
+39045,"Fairfield County, Ohio",10,812910
+39159,"Union County, Ohio",10,812910
+40017,"Canadian County, Oklahoma",10,812910
+42013,"Blair County, Pennsylvania",10,812910
+45073,"Oconee County, South Carolina",10,812910
+45085,"Sumter County, South Carolina",10,812910
+48053,"Burnet County, Texas",10,812910
+48451,"Tom Green County, Texas",10,812910
+51003,"Albemarle County, Virginia",10,812910
+51199,"York County, Virginia",10,812910
+53009,"Clallam County, Washington",10,812910
+53029,"Island County, Washington",10,812910
+55073,"Marathon County, Wisconsin",10,812910
+55127,"Walworth County, Wisconsin",10,812910
+01101,"Montgomery County, Alabama",9,812910
+02090,"Fairbanks North Star Borough, Alaska",9,812910
+04005,"Coconino County, Arizona",9,812910
+06057,"Nevada County, California",9,812910
+13013,"Barrow County, Georgia",9,812910
+16083,"Twin Falls County, Idaho",9,812910
+18173,"Warrick County, Indiana",9,812910
+19061,"Dubuque County, Iowa",9,812910
+20103,"Leavenworth County, Kansas",9,812910
+21227,"Warren County, Kentucky",9,812910
+22005,"Ascension Parish, Louisiana",9,812910
+26115,"Monroe County, Michigan",9,812910
+26147,"St. Clair County, Michigan",9,812910
+26155,"Shiawassee County, Michigan",9,812910
+27131,"Rice County, Minnesota",9,812910
+28059,"Jackson County, Mississippi",9,812910
+28121,"Rankin County, Mississippi",9,812910
+29043,"Christian County, Missouri",9,812910
+29051,"Cole County, Missouri",9,812910
+30081,"Ravalli County, Montana",9,812910
+36069,"Ontario County, New York",9,812910
+36093,"Schenectady County, New York",9,812910
+37151,"Randolph County, North Carolina",9,812910
+39091,"Logan County, Ohio",9,812910
+39173,"Wood County, Ohio",9,812910
+40031,"Comanche County, Oklahoma",9,812910
+41019,"Douglas County, Oregon",9,812910
+41071,"Yamhill County, Oregon",9,812910
+42107,"Schuylkill County, Pennsylvania",9,812910
+42111,"Somerset County, Pennsylvania",9,812910
+45057,"Lancaster County, South Carolina",9,812910
+46083,"Lincoln County, South Dakota",9,812910
+47089,"Jefferson County, Tennessee",9,812910
+47163,"Sullivan County, Tennessee",9,812910
+48257,"Kaufman County, Texas",9,812910
+48485,"Wichita County, Texas",9,812910
+51015,"Augusta County, Virginia",9,812910
+51770,"Roanoke city, Virginia",9,812910
+53007,"Chelan County, Washington",9,812910
+53025,"Grant County, Washington",9,812910
+53037,"Kittitas County, Washington",9,812910
+55027,"Dodge County, Wisconsin",9,812910
+55117,"Sheboygan County, Wisconsin",9,812910
+01077,"Lauderdale County, Alabama",8,812910
+08045,"Garfield County, Colorado",8,812910
+13045,"Carroll County, Georgia",8,812910
+13223,"Paulding County, Georgia",8,812910
+15009,"Maui County, Hawaii",8,812910
+17073,"Henry County, Illinois",8,812910
+18019,"Clark County, Indiana",8,812910
+18091,"LaPorte County, Indiana",8,812910
+18095,"Madison County, Indiana",8,812910
+18099,"Marshall County, Indiana",8,812910
+20045,"Douglas County, Kansas",8,812910
+21029,"Bullitt County, Kentucky",8,812910
+21185,"Oldham County, Kentucky",8,812910
+22015,"Bossier Parish, Louisiana",8,812910
+22019,"Calcasieu Parish, Louisiana",8,812910
+23001,"Androscoggin County, Maine",8,812910
+23017,"Oxford County, Maine",8,812910
+24035,"Queen Anne's County, Maryland",8,812910
+24037,"St. Mary's County, Maryland",8,812910
+26017,"Bay County, Michigan",8,812910
+26025,"Calhoun County, Michigan",8,812910
+26067,"Ionia County, Michigan",8,812910
+27145,"Stearns County, Minnesota",8,812910
+28033,"DeSoto County, Mississippi",8,812910
+29031,"Cape Girardeau County, Missouri",8,812910
+29169,"Pulaski County, Missouri",8,812910
+32023,"Nye County, Nevada",8,812910
+36013,"Chautauqua County, New York",8,812910
+36015,"Chemung County, New York",8,812910
+36063,"Niagara County, New York",8,812910
+36113,"Warren County, New York",8,812910
+38101,"Ward County, North Dakota",8,812910
+39007,"Ashtabula County, Ohio",8,812910
+39119,"Muskingum County, Ohio",8,812910
+41043,"Linn County, Oregon",8,812910
+41053,"Polk County, Oregon",8,812910
+42001,"Adams County, Pennsylvania",8,812910
+42027,"Centre County, Pennsylvania",8,812910
+42037,"Columbia County, Pennsylvania",8,812910
+42073,"Lawrence County, Pennsylvania",8,812910
+42075,"Lebanon County, Pennsylvania",8,812910
+47141,"Putnam County, Tennessee",8,812910
+47155,"Sevier County, Tennessee",8,812910
+48021,"Bastrop County, Texas",8,812910
+48185,"Grimes County, Texas",8,812910
+48221,"Hood County, Texas",8,812910
+48497,"Wise County, Texas",8,812910
+50003,"Bennington County, Vermont",8,812910
+50021,"Rutland County, Vermont",8,812910
+51069,"Frederick County, Virginia",8,812910
+51145,"Powhatan County, Virginia",8,812910
+51800,"Suffolk city, Virginia",8,812910
+54061,"Monongalia County, West Virginia",8,812910
+55097,"Portage County, Wisconsin",8,812910
+55111,"Sauk County, Wisconsin",8,812910
+01043,"Cullman County, Alabama",7,812910
+05131,"Sebastian County, Arkansas",7,812910
+06031,"Kings County, California",7,812910
+08039,"Elbert County, Colorado",7,812910
+08101,"Pueblo County, Colorado",7,812910
+09150,"Northeastern Connecticut Planning Region, Connecticut",7,812910
+12119,"Sumter County, Florida",7,812910
+13015,"Bartow County, Georgia",7,812910
+13021,"Bibb County, Georgia",7,812910
+13031,"Bulloch County, Georgia",7,812910
+13085,"Dawson County, Georgia",7,812910
+13115,"Floyd County, Georgia",7,812910
+13127,"Glynn County, Georgia",7,812910
+13157,"Jackson County, Georgia",7,812910
+13295,"Walker County, Georgia",7,812910
+15001,"Hawaii County, Hawaii",7,812910
+18005,"Bartholomew County, Indiana",7,812910
+18011,"Boone County, Indiana",7,812910
+18037,"Dubois County, Indiana",7,812910
+18043,"Floyd County, Indiana",7,812910
+18067,"Howard County, Indiana",7,812910
+18141,"St. Joseph County, Indiana",7,812910
+19013,"Black Hawk County, Iowa",7,812910
+19169,"Story County, Iowa",7,812910
+20155,"Reno County, Kansas",7,812910
+21037,"Campbell County, Kentucky",7,812910
+21113,"Jessamine County, Kentucky",7,812910
+21151,"Madison County, Kentucky",7,812910
+21199,"Pulaski County, Kentucky",7,812910
+21209,"Scott County, Kentucky",7,812910
+21211,"Shelby County, Kentucky",7,812910
+23009,"Hancock County, Maine",7,812910
+25007,"Dukes County, Massachusetts",7,812910
+27035,"Crow Wing County, Minnesota",7,812910
+27111,"Otter Tail County, Minnesota",7,812910
+28049,"Hinds County, Mississippi",7,812910
+33009,"Grafton County, New Hampshire",7,812910
+35055,"Taos County, New Mexico",7,812910
+37049,"Craven County, North Carolina",7,812910
+37059,"Davie County, North Carolina",7,812910
+37087,"Haywood County, North Carolina",7,812910
+37127,"Nash County, North Carolina",7,812910
+37141,"Pender County, North Carolina",7,812910
+37189,"Watauga County, North Carolina",7,812910
+38035,"Grand Forks County, North Dakota",7,812910
+39003,"Allen County, Ohio",7,812910
+39029,"Columbiana County, Ohio",7,812910
+41007,"Clatsop County, Oregon",7,812910
+41041,"Lincoln County, Oregon",7,812910
+42097,"Northumberland County, Pennsylvania",7,812910
+47001,"Anderson County, Tennessee",7,812910
+47011,"Bradley County, Tennessee",7,812910
+47031,"Coffee County, Tennessee",7,812910
+48019,"Bandera County, Texas",7,812910
+48037,"Bowie County, Texas",7,812910
+48097,"Cooke County, Texas",7,812910
+48135,"Ector County, Texas",7,812910
+49051,"Wasatch County, Utah",7,812910
+51031,"Campbell County, Virginia",7,812910
+51073,"Gloucester County, Virginia",7,812910
+51121,"Montgomery County, Virginia",7,812910
+51161,"Roanoke County, Virginia",7,812910
+51650,"Hampton city, Virginia",7,812910
+51680,"Lynchburg city, Virginia",7,812910
+53015,"Cowlitz County, Washington",7,812910
+53077,"Yakima County, Washington",7,812910
+01051,"Elmore County, Alabama",6,812910
+06093,"Siskiyou County, California",6,812910
+13077,"Coweta County, Georgia",6,812910
+13227,"Pickens County, Georgia",6,812910
+16013,"Blaine County, Idaho",6,812910
+17077,"Jackson County, Illinois",6,812910
+17091,"Kankakee County, Illinois",6,812910
+17095,"Knox County, Illinois",6,812910
+18029,"Dearborn County, Indiana",6,812910
+18109,"Morgan County, Indiana",6,812910
+18113,"Noble County, Indiana",6,812910
+18145,"Shelby County, Indiana",6,812910
+19105,"Jones County, Iowa",6,812910
+19181,"Warren County, Iowa",6,812910
+21145,"McCracken County, Kentucky",6,812910
+23023,"Sagadahoc County, Maine",6,812910
+24015,"Cecil County, Maryland",6,812910
+25011,"Franklin County, Massachusetts",6,812910
+26041,"Delta County, Michigan",6,812910
+26045,"Eaton County, Michigan",6,812910
+26075,"Jackson County, Michigan",6,812910
+26103,"Marquette County, Michigan",6,812910
+26111,"Midland County, Michigan",6,812910
+26159,"Van Buren County, Michigan",6,812910
+27009,"Benton County, Minnesota",6,812910
+28075,"Lauderdale County, Mississippi",6,812910
+29113,"Lincoln County, Missouri",6,812910
+29187,"St. Francois County, Missouri",6,812910
+32005,"Douglas County, Nevada",6,812910
+32019,"Lyon County, Nevada",6,812910
+32510,"Carson City, Nevada",6,812910
+34011,"Cumberland County, New Jersey",6,812910
+36011,"Cayuga County, New York",6,812910
+36045,"Jefferson County, New York",6,812910
+36053,"Madison County, New York",6,812910
+36083,"Rensselaer County, New York",6,812910
+36101,"Steuben County, New York",6,812910
+37039,"Cherokee County, North Carolina",6,812910
+37069,"Franklin County, North Carolina",6,812910
+37157,"Rockingham County, North Carolina",6,812910
+37167,"Stanly County, North Carolina",6,812910
+39037,"Darke County, Ohio",6,812910
+39063,"Hancock County, Ohio",6,812910
+39139,"Richland County, Ohio",6,812910
+40041,"Delaware County, Oklahoma",6,812910
+40119,"Payne County, Oklahoma",6,812910
+42021,"Cambria County, Pennsylvania",6,812910
+42051,"Fayette County, Pennsylvania",6,812910
+42127,"Wayne County, Pennsylvania",6,812910
+45041,"Florence County, South Carolina",6,812910
+45047,"Greenwood County, South Carolina",6,812910
+47045,"Dyer County, Tennessee",6,812910
+47059,"Greene County, Tennessee",6,812910
+48231,"Hunt County, Texas",6,812910
+48259,"Kendall County, Texas",6,812910
+50023,"Washington County, Vermont",6,812910
+50027,"Windsor County, Vermont",6,812910
+51047,"Culpeper County, Virginia",6,812910
+53027,"Grays Harbor County, Washington",6,812910
+53041,"Lewis County, Washington",6,812910
+54079,"Putnam County, West Virginia",6,812910
+55017,"Chippewa County, Wisconsin",6,812910
+55033,"Dunn County, Wisconsin",6,812910
+55085,"Oneida County, Wisconsin",6,812910
+56039,"Teton County, Wyoming",6,812910
+01103,"Morgan County, Alabama",5,812910
+01127,"Walker County, Alabama",5,812910
+05055,"Greene County, Arkansas",5,812910
+05115,"Pope County, Arkansas",5,812910
+06025,"Imperial County, California",5,812910
+06045,"Mendocino County, California",5,812910
+08029,"Delta County, Colorado",5,812910
+08097,"Pitkin County, Colorado",5,812910
+08117,"Summit County, Colorado",5,812910
+12023,"Columbia County, Florida",5,812910
+12055,"Highlands County, Florida",5,812910
+12075,"Levy County, Florida",5,812910
+13029,"Bryan County, Georgia",5,812910
+13063,"Clayton County, Georgia",5,812910
+13095,"Dougherty County, Georgia",5,812910
+13097,"Douglas County, Georgia",5,812910
+13147,"Hart County, Georgia",5,812910
+13185,"Lowndes County, Georgia",5,812910
+13255,"Spalding County, Georgia",5,812910
+13313,"Whitfield County, Georgia",5,812910
+16005,"Bannock County, Idaho",5,812910
+17049,"Effingham County, Illinois",5,812910
+17063,"Grundy County, Illinois",5,812910
+17115,"Macon County, Illinois",5,812910
+17117,"Macoupin County, Illinois",5,812910
+17177,"Stephenson County, Illinois",5,812910
+17187,"Warren County, Illinois",5,812910
+17199,"Williamson County, Illinois",5,812910
+18035,"Delaware County, Indiana",5,812910
+18059,"Hancock County, Indiana",5,812910
+18069,"Huntington County, Indiana",5,812910
+18085,"Kosciusko County, Indiana",5,812910
+19057,"Des Moines County, Iowa",5,812910
+19097,"Jackson County, Iowa",5,812910
+19125,"Marion County, Iowa",5,812910
+20161,"Riley County, Kansas",5,812910
+20169,"Saline County, Kansas",5,812910
+21059,"Daviess County, Kentucky",5,812910
+21117,"Kenton County, Kentucky",5,812910
+21157,"Marshall County, Kentucky",5,812910
+21179,"Nelson County, Kentucky",5,812910
+21195,"Pike County, Kentucky",5,812910
+22063,"Livingston Parish, Louisiana",5,812910
+22109,"Terrebonne Parish, Louisiana",5,812910
+23013,"Knox County, Maine",5,812910
+26037,"Clinton County, Michigan",5,812910
+26073,"Isabella County, Michigan",5,812910
+26151,"Sanilac County, Michigan",5,812910
+27017,"Carlton County, Minnesota",5,812910
+27025,"Chisago County, Minnesota",5,812910
+27147,"Steele County, Minnesota",5,812910
+29007,"Audrain County, Missouri",5,812910
+29021,"Buchanan County, Missouri",5,812910
+29101,"Johnson County, Missouri",5,812910
+33003,"Carroll County, New Hampshire",5,812910
+33019,"Sullivan County, New Hampshire",5,812910
+35015,"Eddy County, New Mexico",5,812910
+35028,"Los Alamos County, New Mexico",5,812910
+36009,"Cattaraugus County, New York",5,812910
+36019,"Clinton County, New York",5,812910
+36021,"Columbia County, New York",5,812910
+36023,"Cortland County, New York",5,812910
+36035,"Fulton County, New York",5,812910
+36039,"Greene County, New York",5,812910
+36077,"Otsego County, New York",5,812910
+36105,"Sullivan County, New York",5,812910
+37023,"Burke County, North Carolina",5,812910
+37027,"Caldwell County, North Carolina",5,812910
+37077,"Granville County, North Carolina",5,812910
+37099,"Jackson County, North Carolina",5,812910
+39019,"Carroll County, Ohio",5,812910
+39043,"Erie County, Ohio",5,812910
+39157,"Tuscarawas County, Ohio",5,812910
+39167,"Washington County, Ohio",5,812910
+40051,"Grady County, Oklahoma",5,812910
+41003,"Benton County, Oregon",5,812910
+41009,"Columbia County, Oregon",5,812910
+41059,"Umatilla County, Oregon",5,812910
+42033,"Clearfield County, Pennsylvania",5,812910
+42039,"Crawford County, Pennsylvania",5,812910
+45043,"Georgetown County, South Carolina",5,812910
+45077,"Pickens County, South Carolina",5,812910
+46011,"Brookings County, South Dakota",5,812910
+46013,"Brown County, South Dakota",5,812910
+46029,"Codington County, South Dakota",5,812910
+46081,"Lawrence County, South Dakota",5,812910
+46093,"Meade County, South Dakota",5,812910
+47003,"Bedford County, Tennessee",5,812910
+47035,"Cumberland County, Tennessee",5,812910
+47043,"Dickson County, Tennessee",5,812910
+47047,"Fayette County, Tennessee",5,812910
+47063,"Hamblen County, Tennessee",5,812910
+47113,"Madison County, Tennessee",5,812910
+48441,"Taylor County, Texas",5,812910
+48473,"Waller County, Texas",5,812910
+48477,"Washington County, Texas",5,812910
+48493,"Wilson County, Texas",5,812910
+49045,"Tooele County, Utah",5,812910
+49047,"Uintah County, Utah",5,812910
+51067,"Franklin County, Virginia",5,812910
+51137,"Orange County, Virginia",5,812910
+51171,"Shenandoah County, Virginia",5,812910
+51660,"Harrisonburg city, Virginia",5,812910
+51683,"Manassas city, Virginia",5,812910
+51740,"Portsmouth city, Virginia",5,812910
+51790,"Staunton city, Virginia",5,812910
+51840,"Winchester city, Virginia",5,812910
+53075,"Whitman County, Washington",5,812910
+54055,"Mercer County, West Virginia",5,812910
+54107,"Wood County, West Virginia",5,812910
+55015,"Calumet County, Wisconsin",5,812910
+55055,"Jefferson County, Wisconsin",5,812910
+55071,"Manitowoc County, Wisconsin",5,812910
+55075,"Marinette County, Wisconsin",5,812910
+55135,"Waupaca County, Wisconsin",5,812910
+55141,"Wood County, Wisconsin",5,812910
+56013,"Fremont County, Wyoming",5,812910
+56033,"Sheridan County, Wyoming",5,812910
+01015,"Calhoun County, Alabama",4,812910
+01019,"Cherokee County, Alabama",4,812910
+01031,"Coffee County, Alabama",4,812910
+01033,"Colbert County, Alabama",4,812910
+01055,"Etowah County, Alabama",4,812910
+05005,"Baxter County, Arkansas",4,812910
+05139,"Union County, Arkansas",4,812910
+06039,"Madera County, California",4,812910
+12129,"Wakulla County, Florida",4,812910
+12133,"Washington County, Florida",4,812910
+13009,"Baldwin County, Georgia",4,812910
+13039,"Camden County, Georgia",4,812910
+13047,"Catoosa County, Georgia",4,812910
+13059,"Clarke County, Georgia",4,812910
+13103,"Effingham County, Georgia",4,812910
+13111,"Fannin County, Georgia",4,812910
+13175,"Laurens County, Georgia",4,812910
+13179,"Liberty County, Georgia",4,812910
+13219,"Oconee County, Georgia",4,812910
+13247,"Rockdale County, Georgia",4,812910
+13275,"Thomas County, Georgia",4,812910
+16011,"Bingham County, Idaho",4,812910
+16017,"Bonner County, Idaho",4,812910
+16039,"Elmore County, Idaho",4,812910
+16045,"Gem County, Idaho",4,812910
+16069,"Nez Perce County, Idaho",4,812910
+17007,"Boone County, Illinois",4,812910
+17027,"Clinton County, Illinois",4,812910
+17141,"Ogle County, Illinois",4,812910
+17203,"Woodford County, Illinois",4,812910
+18047,"Franklin County, Indiana",4,812910
+18053,"Grant County, Indiana",4,812910
+18107,"Montgomery County, Indiana",4,812910
+18129,"Posey County, Indiana",4,812910
+18183,"Whitley County, Indiana",4,812910
+19007,"Appanoose County, Iowa",4,812910
+19031,"Cedar County, Iowa",4,812910
+19059,"Dickinson County, Iowa",4,812910
+19111,"Lee County, Iowa",4,812910
+19123,"Mahaska County, Iowa",4,812910
+19139,"Muscatine County, Iowa",4,812910
+19183,"Washington County, Iowa",4,812910
+19187,"Webster County, Iowa",4,812910
+20111,"Lyon County, Kansas",4,812910
+20149,"Pottawatomie County, Kansas",4,812910
+21001,"Adair County, Kentucky",4,812910
+21009,"Barren County, Kentucky",4,812910
+21047,"Christian County, Kentucky",4,812910
+21049,"Clark County, Kentucky",4,812910
+21239,"Woodford County, Kentucky",4,812910
+22105,"Tangipahoa Parish, Louisiana",4,812910
+23003,"Aroostook County, Maine",4,812910
+23015,"Lincoln County, Maine",4,812910
+26007,"Alpena County, Michigan",4,812910
+26027,"Cass County, Michigan",4,812910
+26137,"Otsego County, Michigan",4,812910
+27007,"Beltrami County, Minnesota",4,812910
+27079,"Le Sueur County, Minnesota",4,812910
+27083,"Lyon County, Minnesota",4,812910
+27085,"McLeod County, Minnesota",4,812910
+27095,"Mille Lacs County, Minnesota",4,812910
+27097,"Morrison County, Minnesota",4,812910
+27169,"Winona County, Minnesota",4,812910
+28003,"Alcorn County, Mississippi",4,812910
+28035,"Forrest County, Mississippi",4,812910
+28071,"Lafayette County, Mississippi",4,812910
+28089,"Madison County, Mississippi",4,812910
+29023,"Butler County, Missouri",4,812910
+29027,"Callaway County, Missouri",4,812910
+29029,"Camden County, Missouri",4,812910
+29107,"Lafayette County, Missouri",4,812910
+29145,"Newton County, Missouri",4,812910
+29161,"Phelps County, Missouri",4,812910
+29207,"Stoddard County, Missouri",4,812910
+29209,"Stone County, Missouri",4,812910
+30049,"Lewis and Clark County, Montana",4,812910
+30053,"Lincoln County, Montana",4,812910
+31019,"Buffalo County, Nebraska",4,812910
+31079,"Hall County, Nebraska",4,812910
+31111,"Lincoln County, Nebraska",4,812910
+31177,"Washington County, Nebraska",4,812910
+36043,"Herkimer County, New York",4,812910
+36089,"St. Lawrence County, New York",4,812910
+36115,"Washington County, New York",4,812910
+36121,"Wyoming County, New York",4,812910
+37003,"Alexander County, North Carolina",4,812910
+37031,"Carteret County, North Carolina",4,812910
+37055,"Dare County, North Carolina",4,812910
+37139,"Pasquotank County, North Carolina",4,812910
+37161,"Rutherford County, North Carolina",4,812910
+37165,"Scotland County, North Carolina",4,812910
+37191,"Wayne County, North Carolina",4,812910
+37193,"Wilkes County, North Carolina",4,812910
+38089,"Stark County, North Dakota",4,812910
+39011,"Auglaize County, Ohio",4,812910
+39021,"Champaign County, Ohio",4,812910
+39039,"Defiance County, Ohio",4,812910
+39109,"Miami County, Ohio",4,812910
+39123,"Ottawa County, Ohio",4,812910
+39143,"Sandusky County, Ohio",4,812910
+39145,"Scioto County, Ohio",4,812910
+39169,"Wayne County, Ohio",4,812910
+40047,"Garfield County, Oklahoma",4,812910
+40083,"Logan County, Oklahoma",4,812910
+40125,"Pottawatomie County, Oklahoma",4,812910
+40147,"Washington County, Oklahoma",4,812910
+41013,"Crook County, Oregon",4,812910
+41035,"Klamath County, Oregon",4,812910
+42063,"Indiana County, Pennsylvania",4,812910
+42099,"Perry County, Pennsylvania",4,812910
+45027,"Clarendon County, South Carolina",4,812910
+45055,"Kershaw County, South Carolina",4,812910
+45059,"Laurens County, South Carolina",4,812910
+47021,"Cheatham County, Tennessee",4,812910
+47107,"McMinn County, Tennessee",4,812910
+48007,"Aransas County, Texas",4,812910
+48071,"Chambers County, Texas",4,812910
+48099,"Coryell County, Texas",4,812910
+48149,"Fayette County, Texas",4,812910
+48199,"Hardin County, Texas",4,812910
+48213,"Henderson County, Texas",4,812910
+48219,"Hockley County, Texas",4,812910
+48299,"Llano County, Texas",4,812910
+48325,"Medina County, Texas",4,812910
+48373,"Polk County, Texas",4,812910
+48401,"Rusk County, Texas",4,812910
+48409,"San Patricio County, Texas",4,812910
+48467,"Van Zandt County, Texas",4,812910
+48471,"Walker County, Texas",4,812910
+48481,"Wharton County, Texas",4,812910
+49003,"Box Elder County, Utah",4,812910
+49021,"Iron County, Utah",4,812910
+50001,"Addison County, Vermont",4,812910
+50015,"Lamoille County, Vermont",4,812910
+50025,"Windham County, Vermont",4,812910
+51009,"Amherst County, Virginia",4,812910
+51011,"Appomattox County, Virginia",4,812910
+51065,"Fluvanna County, Virginia",4,812910
+51093,"Isle of Wight County, Virginia",4,812910
+51101,"King William County, Virginia",4,812910
+51109,"Louisa County, Virginia",4,812910
+51117,"Mecklenburg County, Virginia",4,812910
+51125,"Nelson County, Virginia",4,812910
+51165,"Rockingham County, Virginia",4,812910
+51540,"Charlottesville city, Virginia",4,812910
+51610,"Falls Church city, Virginia",4,812910
+51630,"Fredericksburg city, Virginia",4,812910
+51775,"Salem city, Virginia",4,812910
+53021,"Franklin County, Washington",4,812910
+53045,"Mason County, Washington",4,812910
+53065,"Stevens County, Washington",4,812910
+54011,"Cabell County, West Virginia",4,812910
+54033,"Harrison County, West Virginia",4,812910
+54049,"Marion County, West Virginia",4,812910
+55031,"Douglas County, Wisconsin",4,812910
+55049,"Iowa County, Wisconsin",4,812910
+55081,"Monroe County, Wisconsin",4,812910
+56005,"Campbell County, Wyoming",4,812910
+72005,"Aguadilla Municipio, Puerto Rico",4,812910
+72025,"Caguas Municipio, Puerto Rico",4,812910
+72061,"Guaynabo Municipio, Puerto Rico",4,812910
+72097,"Mayagüez Municipio, Puerto Rico",4,812910
+72113,"Ponce Municipio, Puerto Rico",4,812910
+01027,"Clay County, Alabama",3,812910
+01095,"Marshall County, Alabama",3,812910
+01113,"Russell County, Alabama",3,812910
+01123,"Tallapoosa County, Alabama",3,812910
+05015,"Carroll County, Arkansas",3,812910
+05145,"White County, Arkansas",3,812910
+06047,"Merced County, California",3,812910
+06069,"San Benito County, California",3,812910
+06101,"Sutter County, California",3,812910
+06109,"Tuolumne County, California",3,812910
+08015,"Chaffee County, Colorado",3,812910
+08043,"Fremont County, Colorado",3,812910
+08049,"Grand County, Colorado",3,812910
+08051,"Gunnison County, Colorado",3,812910
+08075,"Logan County, Colorado",3,812910
+08093,"Park County, Colorado",3,812910
+08119,"Teller County, Colorado",3,812910
+12003,"Baker County, Florida",3,812910
+12093,"Okeechobee County, Florida",3,812910
+13035,"Butts County, Georgia",3,812910
+13145,"Harris County, Georgia",3,812910
+13211,"Morgan County, Georgia",3,812910
+13225,"Peach County, Georgia",3,812910
+13237,"Putnam County, Georgia",3,812910
+13285,"Troup County, Georgia",3,812910
+16051,"Jefferson County, Idaho",3,812910
+16053,"Jerome County, Idaho",3,812910
+16065,"Madison County, Idaho",3,812910
+16085,"Valley County, Idaho",3,812910
+17001,"Adams County, Illinois",3,812910
+17029,"Coles County, Illinois",3,812910
+17039,"De Witt County, Illinois",3,812910
+17053,"Ford County, Illinois",3,812910
+17105,"Livingston County, Illinois",3,812910
+17121,"Marion County, Illinois",3,812910
+17133,"Monroe County, Illinois",3,812910
+17165,"Saline County, Illinois",3,812910
+18071,"Jackson County, Indiana",3,812910
+18073,"Jasper County, Indiana",3,812910
+18077,"Jefferson County, Indiana",3,812910
+18083,"Knox County, Indiana",3,812910
+18151,"Steuben County, Indiana",3,812910
+19017,"Bremer County, Iowa",3,812910
+19019,"Buchanan County, Iowa",3,812910
+19041,"Clay County, Iowa",3,812910
+19091,"Humboldt County, Iowa",3,812910
+19095,"Iowa County, Iowa",3,812910
+19101,"Jefferson County, Iowa",3,812910
+19129,"Mills County, Iowa",3,812910
+19149,"Plymouth County, Iowa",3,812910
+19155,"Pottawattamie County, Iowa",3,812910
+19167,"Sioux County, Iowa",3,812910
+19179,"Wapello County, Iowa",3,812910
+20015,"Butler County, Kansas",3,812910
+21027,"Breckinridge County, Kentucky",3,812910
+21035,"Calloway County, Kentucky",3,812910
+21141,"Logan County, Kentucky",3,812910
+21163,"Meade County, Kentucky",3,812910
+22001,"Acadia Parish, Louisiana",3,812910
+22045,"Iberia Parish, Louisiana",3,812910
+22111,"Union Parish, Louisiana",3,812910
+23029,"Washington County, Maine",3,812910
+24001,"Allegany County, Maryland",3,812910
+24041,"Talbot County, Maryland",3,812910
+24047,"Worcester County, Maryland",3,812910
+25019,"Nantucket County, Massachusetts",3,812910
+26039,"Crawford County, Michigan",3,812910
+26043,"Dickinson County, Michigan",3,812910
+26091,"Lenawee County, Michigan",3,812910
+26123,"Newaygo County, Michigan",3,812910
+26129,"Ogemaw County, Michigan",3,812910
+26153,"Schoolcraft County, Michigan",3,812910
+27005,"Becker County, Minnesota",3,812910
+27013,"Blue Earth County, Minnesota",3,812910
+27049,"Goodhue County, Minnesota",3,812910
+27061,"Itasca County, Minnesota",3,812910
+27099,"Mower County, Minnesota",3,812910
+27157,"Wabasha County, Minnesota",3,812910
+27161,"Waseca County, Minnesota",3,812910
+28073,"Lamar County, Mississippi",3,812910
+28081,"Lee County, Mississippi",3,812910
+28085,"Lincoln County, Mississippi",3,812910
+28087,"Lowndes County, Mississippi",3,812910
+28151,"Washington County, Mississippi",3,812910
+29053,"Cooper County, Missouri",3,812910
+29105,"Laclede County, Missouri",3,812910
+29159,"Pettis County, Missouri",3,812910
+29201,"Scott County, Missouri",3,812910
+29213,"Taney County, Missouri",3,812910
+30047,"Lake County, Montana",3,812910
+31001,"Adams County, Nebraska",3,812910
+31053,"Dodge County, Nebraska",3,812910
+31119,"Madison County, Nebraska",3,812910
+32001,"Churchill County, Nevada",3,812910
+32007,"Elko County, Nevada",3,812910
+35061,"Valencia County, New Mexico",3,812910
+36051,"Livingston County, New York",3,812910
+36073,"Orleans County, New York",3,812910
+37013,"Beaufort County, North Carolina",3,812910
+37047,"Columbus County, North Carolina",3,812910
+37085,"Harnett County, North Carolina",3,812910
+37093,"Hoke County, North Carolina",3,812910
+37105,"Lee County, North Carolina",3,812910
+37113,"Macon County, North Carolina",3,812910
+37149,"Polk County, North Carolina",3,812910
+37155,"Robeson County, North Carolina",3,812910
+37171,"Surry County, North Carolina",3,812910
+37185,"Warren County, North Carolina",3,812910
+37195,"Wilson County, North Carolina",3,812910
+37197,"Yadkin County, North Carolina",3,812910
+38105,"Williams County, North Dakota",3,812910
+39005,"Ashland County, Ohio",3,812910
+39013,"Belmont County, Ohio",3,812910
+39015,"Brown County, Ohio",3,812910
+39027,"Clinton County, Ohio",3,812910
+39031,"Coshocton County, Ohio",3,812910
+39047,"Fayette County, Ohio",3,812910
+39107,"Mercer County, Ohio",3,812910
+39117,"Morrow County, Ohio",3,812910
+39135,"Preble County, Ohio",3,812910
+39137,"Putnam County, Ohio",3,812910
+40037,"Creek County, Oklahoma",3,812910
+40087,"McClain County, Oklahoma",3,812910
+40113,"Osage County, Oklahoma",3,812910
+40131,"Rogers County, Oklahoma",3,812910
+40153,"Woodward County, Oklahoma",3,812910
+41011,"Coos County, Oregon",3,812910
+41033,"Josephine County, Oregon",3,812910
+42005,"Armstrong County, Pennsylvania",3,812910
+42009,"Bedford County, Pennsylvania",3,812910
+42035,"Clinton County, Pennsylvania",3,812910
+42061,"Huntingdon County, Pennsylvania",3,812910
+42065,"Jefferson County, Pennsylvania",3,812910
+42067,"Juniata County, Pennsylvania",3,812910
+42087,"Mifflin County, Pennsylvania",3,812910
+42115,"Susquehanna County, Pennsylvania",3,812910
+42117,"Tioga County, Pennsylvania",3,812910
+42131,"Wyoming County, Pennsylvania",3,812910
+45023,"Chester County, South Carolina",3,812910
+45037,"Edgefield County, South Carolina",3,812910
+45053,"Jasper County, South Carolina",3,812910
+45075,"Orangeburg County, South Carolina",3,812910
+46065,"Hughes County, South Dakota",3,812910
+47013,"Campbell County, Tennessee",3,812910
+47019,"Carter County, Tennessee",3,812910
+47051,"Franklin County, Tennessee",3,812910
+47073,"Hawkins County, Tennessee",3,812910
+47077,"Henderson County, Tennessee",3,812910
+47081,"Hickman County, Tennessee",3,812910
+47087,"Jackson County, Tennessee",3,812910
+47099,"Lawrence County, Tennessee",3,812910
+47123,"Monroe County, Tennessee",3,812910
+47177,"Warren County, Tennessee",3,812910
+48171,"Gillespie County, Texas",3,812910
+48203,"Harrison County, Texas",3,812910
+48347,"Nacogdoches County, Texas",3,812910
+48361,"Orange County, Texas",3,812910
+48375,"Potter County, Texas",3,812910
+48425,"Somervell County, Texas",3,812910
+48449,"Titus County, Texas",3,812910
+48479,"Webb County, Texas",3,812910
+49041,"Sevier County, Utah",3,812910
+51019,"Bedford County, Virginia",3,812910
+51063,"Floyd County, Virginia",3,812910
+51071,"Giles County, Virginia",3,812910
+51119,"Middlesex County, Virginia",3,812910
+51187,"Warren County, Virginia",3,812910
+51191,"Washington County, Virginia",3,812910
+51570,"Colonial Heights city, Virginia",3,812910
+51580,"Covington city, Virginia",3,812910
+51600,"Fairfax city, Virginia",3,812910
+53055,"San Juan County, Washington",3,812910
+54009,"Brooke County, West Virginia",3,812910
+54069,"Ohio County, West Virginia",3,812910
+55045,"Green County, Wisconsin",3,812910
+55047,"Green Lake County, Wisconsin",3,812910
+55061,"Kewaunee County, Wisconsin",3,812910
+55067,"Langlade County, Wisconsin",3,812910
+55093,"Pierce County, Wisconsin",3,812910
+55095,"Polk County, Wisconsin",3,812910
+55115,"Shawano County, Wisconsin",3,812910
+55137,"Waushara County, Wisconsin",3,812910
+56001,"Albany County, Wyoming",3,812910
+56029,"Park County, Wyoming",3,812910
+72011,"Añasco Municipio, Puerto Rico",3,812910
+72119,"Río Grande Municipio, Puerto Rico",3,812910

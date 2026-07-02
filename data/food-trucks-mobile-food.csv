@@ -1,0 +1,853 @@
+county_fips,county_name,establishments,naics
+06037,"Los Angeles County, California",289,722330
+04013,"Maricopa County, Arizona",196,722330
+48453,"Travis County, Texas",189,722330
+12086,"Miami-Dade County, Florida",155,722330
+41051,"Multnomah County, Oregon",154,722330
+06073,"San Diego County, California",151,722330
+53033,"King County, Washington",133,722330
+48201,"Harris County, Texas",126,722330
+36081,"Queens County, New York",112,722330
+32003,"Clark County, Nevada",110,722330
+48029,"Bexar County, Texas",105,722330
+12057,"Hillsborough County, Florida",97,722330
+12095,"Orange County, Florida",92,722330
+15003,"Honolulu County, Hawaii",87,722330
+06059,"Orange County, California",80,722330
+49035,"Salt Lake County, Utah",72,722330
+06085,"Santa Clara County, California",70,722330
+42101,"Philadelphia County, Pennsylvania",70,722330
+39049,"Franklin County, Ohio",67,722330
+12011,"Broward County, Florida",66,722330
+17031,"Cook County, Illinois",64,722330
+26163,"Wayne County, Michigan",59,722330
+37183,"Wake County, North Carolina",59,722330
+41017,"Deschutes County, Oregon",59,722330
+06067,"Sacramento County, California",58,722330
+12099,"Palm Beach County, Florida",58,722330
+36047,"Kings County, New York",58,722330
+37119,"Mecklenburg County, North Carolina",58,722330
+12031,"Duval County, Florida",57,722330
+27053,"Hennepin County, Minnesota",57,722330
+36103,"Suffolk County, New York",56,722330
+41067,"Washington County, Oregon",56,722330
+48491,"Williamson County, Texas",55,722330
+06001,"Alameda County, California",54,722330
+25017,"Middlesex County, Massachusetts",54,722330
+08031,"Denver County, Colorado",53,722330
+13121,"Fulton County, Georgia",53,722330
+47037,"Davidson County, Tennessee",51,722330
+48113,"Dallas County, Texas",50,722330
+06019,"Fresno County, California",49,722330
+16001,"Ada County, Idaho",48,722330
+06065,"Riverside County, California",47,722330
+41039,"Lane County, Oregon",47,722330
+12103,"Pinellas County, Florida",46,722330
+49049,"Utah County, Utah",46,722330
+06077,"San Joaquin County, California",45,722330
+15009,"Maui County, Hawaii",45,722330
+48439,"Tarrant County, Texas",44,722330
+04019,"Pima County, Arizona",42,722330
+08059,"Jefferson County, Colorado",41,722330
+42003,"Allegheny County, Pennsylvania",41,722330
+25027,"Worcester County, Massachusetts",40,722330
+36059,"Nassau County, New York",39,722330
+48141,"El Paso County, Texas",39,722330
+02020,"Anchorage Municipality, Alaska",38,722330
+06071,"San Bernardino County, California",38,722330
+06099,"Stanislaus County, California",38,722330
+12097,"Osceola County, Florida",38,722330
+12071,"Lee County, Florida",37,722330
+27123,"Ramsey County, Minnesota",37,722330
+45019,"Charleston County, South Carolina",37,722330
+55079,"Milwaukee County, Wisconsin",37,722330
+08005,"Arapahoe County, Colorado",36,722330
+24005,"Baltimore County, Maryland",36,722330
+36119,"Westchester County, New York",36,722330
+06075,"San Francisco County, California",35,722330
+08041,"El Paso County, Colorado",35,722330
+12033,"Escambia County, Florida",35,722330
+25025,"Suffolk County, Massachusetts",35,722330
+34003,"Bergen County, New Jersey",35,722330
+35001,"Bernalillo County, New Mexico",35,722330
+36029,"Erie County, New York",35,722330
+48121,"Denton County, Texas",35,722330
+40109,"Oklahoma County, Oklahoma",34,722330
+53073,"Whatcom County, Washington",34,722330
+08001,"Adams County, Colorado",33,722330
+21111,"Jefferson County, Kentucky",33,722330
+23005,"Cumberland County, Maine",33,722330
+06081,"San Mateo County, California",32,722330
+06097,"Sonoma County, California",32,722330
+29095,"Jackson County, Missouri",32,722330
+25005,"Bristol County, Massachusetts",31,722330
+36055,"Monroe County, New York",31,722330
+41005,"Clackamas County, Oregon",31,722330
+06013,"Contra Costa County, California",30,722330
+12105,"Polk County, Florida",30,722330
+18097,"Marion County, Indiana",30,722330
+06029,"Kern County, California",29,722330
+29189,"St. Louis County, Missouri",29,722330
+47093,"Knox County, Tennessee",29,722330
+51059,"Fairfax County, Virginia",29,722330
+06111,"Ventura County, California",28,722330
+31055,"Douglas County, Nebraska",28,722330
+48209,"Hays County, Texas",28,722330
+53053,"Pierce County, Washington",28,722330
+08069,"Larimer County, Colorado",27,722330
+15007,"Kauai County, Hawaii",27,722330
+25009,"Essex County, Massachusetts",27,722330
+25021,"Norfolk County, Massachusetts",27,722330
+36061,"New York County, New York",27,722330
+05007,"Benton County, Arkansas",26,722330
+39061,"Hamilton County, Ohio",26,722330
+41047,"Marion County, Oregon",26,722330
+47149,"Rutherford County, Tennessee",26,722330
+48085,"Collin County, Texas",26,722330
+53061,"Snohomish County, Washington",26,722330
+72127,"San Juan Municipio, Puerto Rico",26,722330
+09110,"Capitol Planning Region, Connecticut",25,722330
+10003,"New Castle County, Delaware",25,722330
+12009,"Brevard County, Florida",25,722330
+12069,"Lake County, Florida",25,722330
+12109,"St. Johns County, Florida",25,722330
+16027,"Canyon County, Idaho",25,722330
+48215,"Hidalgo County, Texas",25,722330
+51810,"Virginia Beach city, Virginia",25,722330
+24031,"Montgomery County, Maryland",24,722330
+26125,"Oakland County, Michigan",24,722330
+32031,"Washoe County, Nevada",24,722330
+34013,"Essex County, New Jersey",24,722330
+53005,"Benton County, Washington",24,722330
+12101,"Pasco County, Florida",23,722330
+13089,"DeKalb County, Georgia",23,722330
+20091,"Johnson County, Kansas",23,722330
+36027,"Dutchess County, New York",23,722330
+44007,"Providence County, Rhode Island",23,722330
+01073,"Jefferson County, Alabama",22,722330
+09190,"Western Connecticut Planning Region, Connecticut",22,722330
+19153,"Polk County, Iowa",22,722330
+34025,"Monmouth County, New Jersey",22,722330
+36067,"Onondaga County, New York",22,722330
+39035,"Cuyahoga County, Ohio",22,722330
+42091,"Montgomery County, Pennsylvania",22,722330
+48027,"Bell County, Texas",22,722330
+48339,"Montgomery County, Texas",22,722330
+53067,"Thurston County, Washington",22,722330
+55025,"Dane County, Wisconsin",22,722330
+08013,"Boulder County, Colorado",21,722330
+09170,"South Central Connecticut Planning Region, Connecticut",21,722330
+12073,"Leon County, Florida",21,722330
+12083,"Marion County, Florida",21,722330
+12127,"Volusia County, Florida",21,722330
+26081,"Kent County, Michigan",21,722330
+37021,"Buncombe County, North Carolina",21,722330
+49011,"Davis County, Utah",21,722330
+53011,"Clark County, Washington",21,722330
+01089,"Madison County, Alabama",20,722330
+05119,"Pulaski County, Arkansas",20,722330
+06023,"Humboldt County, California",20,722330
+12117,"Seminole County, Florida",20,722330
+21067,"Fayette County, Kentucky",20,722330
+42071,"Lancaster County, Pennsylvania",20,722330
+48157,"Fort Bend County, Texas",20,722330
+48329,"Midland County, Texas",20,722330
+02170,"Matanuska-Susitna Borough, Alaska",19,722330
+06053,"Monterey County, California",19,722330
+08077,"Mesa County, Colorado",19,722330
+08123,"Weld County, Colorado",19,722330
+12021,"Collier County, Florida",19,722330
+15001,"Hawaii County, Hawaii",19,722330
+16055,"Kootenai County, Idaho",19,722330
+24033,"Prince George's County, Maryland",19,722330
+24510,"Baltimore city, Maryland",19,722330
+34031,"Passaic County, New Jersey",19,722330
+40143,"Tulsa County, Oklahoma",19,722330
+47157,"Shelby County, Tennessee",19,722330
+53063,"Spokane County, Washington",19,722330
+06107,"Tulare County, California",18,722330
+08035,"Douglas County, Colorado",18,722330
+35013,"Doña Ana County, New Mexico",18,722330
+36071,"Orange County, New York",18,722330
+45045,"Greenville County, South Carolina",18,722330
+51041,"Chesterfield County, Virginia",18,722330
+53077,"Yakima County, Washington",18,722330
+17089,"Kane County, Illinois",17,722330
+27003,"Anoka County, Minnesota",17,722330
+29077,"Greene County, Missouri",17,722330
+30063,"Missoula County, Montana",17,722330
+34017,"Hudson County, New Jersey",17,722330
+36005,"Bronx County, New York",17,722330
+42011,"Berks County, Pennsylvania",17,722330
+49053,"Washington County, Utah",17,722330
+05143,"Washington County, Arkansas",16,722330
+06079,"San Luis Obispo County, California",16,722330
+12001,"Alachua County, Florida",16,722330
+24003,"Anne Arundel County, Maryland",16,722330
+25023,"Plymouth County, Massachusetts",16,722330
+34029,"Ocean County, New Jersey",16,722330
+39095,"Lucas County, Ohio",16,722330
+41029,"Jackson County, Oregon",16,722330
+51760,"Richmond city, Virginia",16,722330
+05045,"Faulkner County, Arkansas",15,722330
+06061,"Placer County, California",15,722330
+06087,"Santa Cruz County, California",15,722330
+12081,"Manatee County, Florida",15,722330
+12113,"Santa Rosa County, Florida",15,722330
+12115,"Sarasota County, Florida",15,722330
+13135,"Gwinnett County, Georgia",15,722330
+30029,"Flathead County, Montana",15,722330
+30031,"Gallatin County, Montana",15,722330
+34023,"Middlesex County, New Jersey",15,722330
+35049,"Santa Fe County, New Mexico",15,722330
+37063,"Durham County, North Carolina",15,722330
+37081,"Guilford County, North Carolina",15,722330
+42017,"Bucks County, Pennsylvania",15,722330
+47187,"Williamson County, Tennessee",15,722330
+53021,"Franklin County, Washington",15,722330
+02122,"Kenai Peninsula Borough, Alaska",14,722330
+06047,"Merced County, California",14,722330
+06083,"Santa Barbara County, California",14,722330
+06095,"Solano County, California",14,722330
+12091,"Okaloosa County, Florida",14,722330
+12111,"St. Lucie County, Florida",14,722330
+12131,"Walton County, Florida",14,722330
+22071,"Orleans Parish, Louisiana",14,722330
+29183,"St. Charles County, Missouri",14,722330
+31109,"Lancaster County, Nebraska",14,722330
+39099,"Mahoning County, Ohio",14,722330
+39153,"Summit County, Ohio",14,722330
+45091,"York County, South Carolina",14,722330
+48091,"Comal County, Texas",14,722330
+02090,"Fairbanks North Star Borough, Alaska",13,722330
+04027,"Yuma County, Arizona",13,722330
+08067,"La Plata County, Colorado",13,722330
+09120,"Greater Bridgeport Planning Region, Connecticut",13,722330
+11001,"District of Columbia, District of Columbia",13,722330
+12085,"Martin County, Florida",13,722330
+17043,"DuPage County, Illinois",13,722330
+26055,"Grand Traverse County, Michigan",13,722330
+26139,"Ottawa County, Michigan",13,722330
+39017,"Butler County, Ohio",13,722330
+39113,"Montgomery County, Ohio",13,722330
+42043,"Dauphin County, Pennsylvania",13,722330
+51019,"Bedford County, Virginia",13,722330
+51107,"Loudoun County, Virginia",13,722330
+08101,"Pueblo County, Colorado",12,722330
+09140,"Naugatuck Valley Planning Region, Connecticut",12,722330
+16019,"Bonneville County, Idaho",12,722330
+18003,"Allen County, Indiana",12,722330
+20173,"Sedgwick County, Kansas",12,722330
+24027,"Howard County, Maryland",12,722330
+29510,"St. Louis city, Missouri",12,722330
+30111,"Yellowstone County, Montana",12,722330
+33015,"Rockingham County, New Hampshire",12,722330
+37067,"Forsyth County, North Carolina",12,722330
+42077,"Lehigh County, Pennsylvania",12,722330
+45051,"Horry County, South Carolina",12,722330
+48355,"Nueces County, Texas",12,722330
+04025,"Yavapai County, Arizona",11,722330
+06007,"Butte County, California",11,722330
+12005,"Bay County, Florida",11,722330
+12087,"Monroe County, Florida",11,722330
+23031,"York County, Maine",11,722330
+24025,"Harford County, Maryland",11,722330
+25001,"Barnstable County, Massachusetts",11,722330
+27037,"Dakota County, Minnesota",11,722330
+27163,"Washington County, Minnesota",11,722330
+29213,"Taney County, Missouri",11,722330
+34007,"Camden County, New Jersey",11,722330
+36001,"Albany County, New York",11,722330
+36091,"Saratoga County, New York",11,722330
+37051,"Cumberland County, North Carolina",11,722330
+41033,"Josephine County, Oregon",11,722330
+41043,"Linn County, Oregon",11,722330
+41071,"Yamhill County, Oregon",11,722330
+42079,"Luzerne County, Pennsylvania",11,722330
+48167,"Galveston County, Texas",11,722330
+48309,"McLennan County, Texas",11,722330
+49005,"Cache County, Utah",11,722330
+51087,"Henrico County, Virginia",11,722330
+01117,"Shelby County, Alabama",10,722330
+04005,"Coconino County, Arizona",10,722330
+10005,"Sussex County, Delaware",10,722330
+12015,"Charlotte County, Florida",10,722330
+12017,"Citrus County, Florida",10,722330
+12053,"Hernando County, Florida",10,722330
+13057,"Cherokee County, Georgia",10,722330
+13067,"Cobb County, Georgia",10,722330
+16005,"Bannock County, Idaho",10,722330
+17019,"Champaign County, Illinois",10,722330
+17111,"McHenry County, Illinois",10,722330
+26099,"Macomb County, Michigan",10,722330
+33011,"Hillsborough County, New Hampshire",10,722330
+34021,"Mercer County, New Jersey",10,722330
+36063,"Niagara County, New York",10,722330
+36075,"Oswego County, New York",10,722330
+39103,"Medina County, Ohio",10,722330
+39151,"Stark County, Ohio",10,722330
+42027,"Centre County, Pennsylvania",10,722330
+42133,"York County, Pennsylvania",10,722330
+45013,"Beaufort County, South Carolina",10,722330
+45079,"Richland County, South Carolina",10,722330
+47125,"Montgomery County, Tennessee",10,722330
+47179,"Washington County, Tennessee",10,722330
+48021,"Bastrop County, Texas",10,722330
+48039,"Brazoria County, Texas",10,722330
+48061,"Cameron County, Texas",10,722330
+48187,"Guadalupe County, Texas",10,722330
+49019,"Grand County, Utah",10,722330
+49057,"Weber County, Utah",10,722330
+51085,"Hanover County, Virginia",10,722330
+51153,"Prince William County, Virginia",10,722330
+51700,"Newport News city, Virginia",10,722330
+72061,"Guaynabo Municipio, Puerto Rico",10,722330
+01125,"Tuscaloosa County, Alabama",9,722330
+04021,"Pinal County, Arizona",9,722330
+06055,"Napa County, California",9,722330
+13063,"Clayton County, Georgia",9,722330
+16057,"Latah County, Idaho",9,722330
+21093,"Hardin County, Kentucky",9,722330
+22033,"East Baton Rouge Parish, Louisiana",9,722330
+22051,"Jefferson Parish, Louisiana",9,722330
+26049,"Genesee County, Michigan",9,722330
+27019,"Carver County, Minnesota",9,722330
+29019,"Boone County, Missouri",9,722330
+34009,"Cape May County, New Jersey",9,722330
+34019,"Hunterdon County, New Jersey",9,722330
+34039,"Union County, New Jersey",9,722330
+36065,"Oneida County, New York",9,722330
+37101,"Johnston County, North Carolina",9,722330
+37129,"New Hanover County, North Carolina",9,722330
+41035,"Klamath County, Oregon",9,722330
+42045,"Delaware County, Pennsylvania",9,722330
+42049,"Erie County, Pennsylvania",9,722330
+42129,"Westmoreland County, Pennsylvania",9,722330
+47065,"Hamilton County, Tennessee",9,722330
+47165,"Sumner County, Tennessee",9,722330
+48041,"Brazos County, Texas",9,722330
+50007,"Chittenden County, Vermont",9,722330
+51047,"Culpeper County, Virginia",9,722330
+53057,"Skagit County, Washington",9,722330
+55105,"Rock County, Wisconsin",9,722330
+56025,"Natrona County, Wyoming",9,722330
+01039,"Covington County, Alabama",8,722330
+08015,"Chaffee County, Colorado",8,722330
+09180,"Southeastern Connecticut Planning Region, Connecticut",8,722330
+12019,"Clay County, Florida",8,722330
+18063,"Hendricks County, Indiana",8,722330
+18089,"Lake County, Indiana",8,722330
+18141,"St. Joseph County, Indiana",8,722330
+19113,"Linn County, Iowa",8,722330
+22055,"Lafayette Parish, Louisiana",8,722330
+25015,"Hampshire County, Massachusetts",8,722330
+30049,"Lewis and Clark County, Montana",8,722330
+34005,"Burlington County, New Jersey",8,722330
+34035,"Somerset County, New Jersey",8,722330
+37071,"Gaston County, North Carolina",8,722330
+37133,"Onslow County, North Carolina",8,722330
+38017,"Cass County, North Dakota",8,722330
+39041,"Delaware County, Ohio",8,722330
+39165,"Warren County, Ohio",8,722330
+40031,"Comanche County, Oklahoma",8,722330
+41003,"Benton County, Oregon",8,722330
+42013,"Blair County, Pennsylvania",8,722330
+44009,"Washington County, Rhode Island",8,722330
+45015,"Berkeley County, South Carolina",8,722330
+45063,"Lexington County, South Carolina",8,722330
+48251,"Johnson County, Texas",8,722330
+48367,"Parker County, Texas",8,722330
+51003,"Albemarle County, Virginia",8,722330
+51550,"Chesapeake city, Virginia",8,722330
+55059,"Kenosha County, Wisconsin",8,722330
+72025,"Caguas Municipio, Puerto Rico",8,722330
+06017,"El Dorado County, California",7,722330
+08117,"Summit County, Colorado",7,722330
+09130,"Lower Connecticut River Valley Planning Region, Connecticut",7,722330
+10001,"Kent County, Delaware",7,722330
+12119,"Sumter County, Florida",7,722330
+17163,"St. Clair County, Illinois",7,722330
+17167,"Sangamon County, Illinois",7,722330
+18039,"Elkhart County, Indiana",7,722330
+18105,"Monroe County, Indiana",7,722330
+22015,"Bossier Parish, Louisiana",7,722330
+22103,"St. Tammany Parish, Louisiana",7,722330
+23011,"Kennebec County, Maine",7,722330
+25003,"Berkshire County, Massachusetts",7,722330
+25013,"Hampden County, Massachusetts",7,722330
+26093,"Livingston County, Michigan",7,722330
+27137,"St. Louis County, Minnesota",7,722330
+27171,"Wright County, Minnesota",7,722330
+28047,"Harrison County, Mississippi",7,722330
+29047,"Clay County, Missouri",7,722330
+34027,"Morris County, New Jersey",7,722330
+36111,"Ulster County, New York",7,722330
+37097,"Iredell County, North Carolina",7,722330
+37191,"Wayne County, North Carolina",7,722330
+39045,"Fairfield County, Ohio",7,722330
+39169,"Wayne County, Ohio",7,722330
+41041,"Lincoln County, Oregon",7,722330
+41053,"Polk County, Oregon",7,722330
+41065,"Wasco County, Oregon",7,722330
+42075,"Lebanon County, Pennsylvania",7,722330
+45035,"Dorchester County, South Carolina",7,722330
+47155,"Sevier County, Tennessee",7,722330
+48303,"Lubbock County, Texas",7,722330
+48381,"Randall County, Texas",7,722330
+48451,"Tom Green County, Texas",7,722330
+48485,"Wichita County, Texas",7,722330
+53007,"Chelan County, Washington",7,722330
+53031,"Jefferson County, Washington",7,722330
+53035,"Kitsap County, Washington",7,722330
+72021,"Bayamón Municipio, Puerto Rico",7,722330
+01069,"Houston County, Alabama",6,722330
+04015,"Mohave County, Arizona",6,722330
+05051,"Garland County, Arkansas",6,722330
+05125,"Saline County, Arkansas",6,722330
+05145,"White County, Arkansas",6,722330
+08039,"Elbert County, Colorado",6,722330
+09160,"Northwest Hills Planning Region, Connecticut",6,722330
+12089,"Nassau County, Florida",6,722330
+13117,"Forsyth County, Georgia",6,722330
+13223,"Paulding County, Georgia",6,722330
+16031,"Cassia County, Idaho",6,722330
+16065,"Madison County, Idaho",6,722330
+17113,"McLean County, Illinois",6,722330
+17197,"Will County, Illinois",6,722330
+18057,"Hamilton County, Indiana",6,722330
+18081,"Johnson County, Indiana",6,722330
+18157,"Tippecanoe County, Indiana",6,722330
+20209,"Wyandotte County, Kansas",6,722330
+22019,"Calcasieu Parish, Louisiana",6,722330
+23019,"Penobscot County, Maine",6,722330
+24009,"Calvert County, Maryland",6,722330
+24021,"Frederick County, Maryland",6,722330
+26045,"Eaton County, Michigan",6,722330
+26161,"Washtenaw County, Michigan",6,722330
+27131,"Rice County, Minnesota",6,722330
+27139,"Scott County, Minnesota",6,722330
+28121,"Rankin County, Mississippi",6,722330
+29043,"Christian County, Missouri",6,722330
+31153,"Sarpy County, Nebraska",6,722330
+34001,"Atlantic County, New Jersey",6,722330
+35005,"Chaves County, New Mexico",6,722330
+35045,"San Juan County, New Mexico",6,722330
+36085,"Richmond County, New York",6,722330
+36117,"Wayne County, New York",6,722330
+37135,"Orange County, North Carolina",6,722330
+37179,"Union County, North Carolina",6,722330
+39133,"Portage County, Ohio",6,722330
+41007,"Clatsop County, Oregon",6,722330
+42029,"Chester County, Pennsylvania",6,722330
+42041,"Cumberland County, Pennsylvania",6,722330
+44005,"Newport County, Rhode Island",6,722330
+45007,"Anderson County, South Carolina",6,722330
+45083,"Spartanburg County, South Carolina",6,722330
+46103,"Pennington County, South Dakota",6,722330
+47043,"Dickson County, Tennessee",6,722330
+51193,"Westmoreland County, Virginia",6,722330
+51540,"Charlottesville city, Virginia",6,722330
+53037,"Kittitas County, Washington",6,722330
+55089,"Ozaukee County, Wisconsin",6,722330
+55133,"Waukesha County, Wisconsin",6,722330
+56013,"Fremont County, Wyoming",6,722330
+56029,"Park County, Wyoming",6,722330
+66160,"Tamuning Municipality, Guam",6,722330
+01097,"Mobile County, Alabama",5,722330
+04003,"Cochise County, Arizona",5,722330
+05115,"Pope County, Arkansas",5,722330
+06031,"Kings County, California",5,722330
+06113,"Yolo County, California",5,722330
+08045,"Garfield County, Colorado",5,722330
+08049,"Grand County, Colorado",5,722330
+08051,"Gunnison County, Colorado",5,722330
+08085,"Montrose County, Colorado",5,722330
+12035,"Flagler County, Florida",5,722330
+12129,"Wakulla County, Florida",5,722330
+13051,"Chatham County, Georgia",5,722330
+13073,"Columbia County, Georgia",5,722330
+16017,"Bonner County, Idaho",5,722330
+16083,"Twin Falls County, Idaho",5,722330
+17119,"Madison County, Illinois",5,722330
+18011,"Boone County, Indiana",5,722330
+18127,"Porter County, Indiana",5,722330
+19193,"Woodbury County, Iowa",5,722330
+20155,"Reno County, Kansas",5,722330
+20177,"Shawnee County, Kansas",5,722330
+21029,"Bullitt County, Kentucky",5,722330
+22017,"Caddo Parish, Louisiana",5,722330
+23009,"Hancock County, Maine",5,722330
+24013,"Carroll County, Maryland",5,722330
+25011,"Franklin County, Massachusetts",5,722330
+26047,"Emmet County, Michigan",5,722330
+26065,"Ingham County, Michigan",5,722330
+26075,"Jackson County, Michigan",5,722330
+27109,"Olmsted County, Minnesota",5,722330
+29023,"Butler County, Missouri",5,722330
+29071,"Franklin County, Missouri",5,722330
+30081,"Ravalli County, Montana",5,722330
+32007,"Elko County, Nevada",5,722330
+33013,"Merrimack County, New Hampshire",5,722330
+35015,"Eddy County, New Mexico",5,722330
+36013,"Chautauqua County, New York",5,722330
+36077,"Otsego County, New York",5,722330
+36087,"Rockland County, New York",5,722330
+36109,"Tompkins County, New York",5,722330
+37025,"Cabarrus County, North Carolina",5,722330
+37035,"Catawba County, North Carolina",5,722330
+37099,"Jackson County, North Carolina",5,722330
+37109,"Lincoln County, North Carolina",5,722330
+37125,"Moore County, North Carolina",5,722330
+37141,"Pender County, North Carolina",5,722330
+39081,"Jefferson County, Ohio",5,722330
+39085,"Lake County, Ohio",5,722330
+39119,"Muskingum County, Ohio",5,722330
+39155,"Trumbull County, Ohio",5,722330
+39159,"Union County, Ohio",5,722330
+40017,"Canadian County, Oklahoma",5,722330
+41059,"Umatilla County, Oregon",5,722330
+42001,"Adams County, Pennsylvania",5,722330
+42007,"Beaver County, Pennsylvania",5,722330
+42089,"Monroe County, Pennsylvania",5,722330
+42095,"Northampton County, Pennsylvania",5,722330
+45057,"Lancaster County, South Carolina",5,722330
+46099,"Minnehaha County, South Dakota",5,722330
+47163,"Sullivan County, Tennessee",5,722330
+47189,"Wilson County, Tennessee",5,722330
+48139,"Ellis County, Texas",5,722330
+48299,"Llano County, Texas",5,722330
+48423,"Smith County, Texas",5,722330
+50005,"Caledonia County, Vermont",5,722330
+50011,"Franklin County, Vermont",5,722330
+51001,"Accomack County, Virginia",5,722330
+51013,"Arlington County, Virginia",5,722330
+51650,"Hampton city, Virginia",5,722330
+51710,"Norfolk city, Virginia",5,722330
+53047,"Okanogan County, Washington",5,722330
+55087,"Outagamie County, Wisconsin",5,722330
+55093,"Pierce County, Wisconsin",5,722330
+55111,"Sauk County, Wisconsin",5,722330
+56001,"Albany County, Wyoming",5,722330
+56021,"Laramie County, Wyoming",5,722330
+72003,"Aguada Municipio, Puerto Rico",5,722330
+72031,"Carolina Municipio, Puerto Rico",5,722330
+72113,"Ponce Municipio, Puerto Rico",5,722330
+01003,"Baldwin County, Alabama",4,722330
+01015,"Calhoun County, Alabama",4,722330
+02063,"Chugach Census Area, Alaska",4,722330
+02110,"Juneau City and Borough, Alaska",4,722330
+02130,"Ketchikan Gateway Borough, Alaska",4,722330
+05015,"Carroll County, Arkansas",4,722330
+05031,"Craighead County, Arkansas",4,722330
+05131,"Sebastian County, Arkansas",4,722330
+06039,"Madera County, California",4,722330
+06057,"Nevada County, California",4,722330
+06101,"Sutter County, California",4,722330
+08093,"Park County, Colorado",4,722330
+12039,"Gadsden County, Florida",4,722330
+12093,"Okeechobee County, Florida",4,722330
+13015,"Bartow County, Georgia",4,722330
+13029,"Bryan County, Georgia",4,722330
+13113,"Fayette County, Georgia",4,722330
+13139,"Hall County, Georgia",4,722330
+16009,"Benewah County, Idaho",4,722330
+16051,"Jefferson County, Idaho",4,722330
+16085,"Valley County, Idaho",4,722330
+17063,"Grundy County, Illinois",4,722330
+17199,"Williamson County, Illinois",4,722330
+18035,"Delaware County, Indiana",4,722330
+18061,"Harrison County, Indiana",4,722330
+18087,"LaGrange County, Indiana",4,722330
+19061,"Dubuque County, Iowa",4,722330
+19163,"Scott County, Iowa",4,722330
+19169,"Story County, Iowa",4,722330
+20045,"Douglas County, Kansas",4,722330
+20055,"Finney County, Kansas",4,722330
+20161,"Riley County, Kansas",4,722330
+21059,"Daviess County, Kentucky",4,722330
+21117,"Kenton County, Kentucky",4,722330
+22069,"Natchitoches Parish, Louisiana",4,722330
+22079,"Rapides Parish, Louisiana",4,722330
+22105,"Tangipahoa Parish, Louisiana",4,722330
+23015,"Lincoln County, Maine",4,722330
+23023,"Sagadahoc County, Maine",4,722330
+24015,"Cecil County, Maryland",4,722330
+24043,"Washington County, Maryland",4,722330
+24047,"Worcester County, Maryland",4,722330
+25007,"Dukes County, Massachusetts",4,722330
+26021,"Berrien County, Michigan",4,722330
+26103,"Marquette County, Michigan",4,722330
+26145,"Saginaw County, Michigan",4,722330
+27141,"Sherburne County, Minnesota",4,722330
+27145,"Stearns County, Minnesota",4,722330
+28049,"Hinds County, Mississippi",4,722330
+29029,"Camden County, Missouri",4,722330
+29097,"Jasper County, Missouri",4,722330
+29099,"Jefferson County, Missouri",4,722330
+29113,"Lincoln County, Missouri",4,722330
+29145,"Newton County, Missouri",4,722330
+30047,"Lake County, Montana",4,722330
+30067,"Park County, Montana",4,722330
+31141,"Platte County, Nebraska",4,722330
+33009,"Grafton County, New Hampshire",4,722330
+36009,"Cattaraugus County, New York",4,722330
+36021,"Columbia County, New York",4,722330
+36025,"Delaware County, New York",4,722330
+36039,"Greene County, New York",4,722330
+36093,"Schenectady County, New York",4,722330
+36115,"Washington County, New York",4,722330
+37045,"Cleveland County, North Carolina",4,722330
+37057,"Davidson County, North Carolina",4,722330
+37087,"Haywood County, North Carolina",4,722330
+37089,"Henderson County, North Carolina",4,722330
+37127,"Nash County, North Carolina",4,722330
+37147,"Pitt County, North Carolina",4,722330
+38101,"Ward County, North Dakota",4,722330
+38105,"Williams County, North Dakota",4,722330
+39043,"Erie County, Ohio",4,722330
+39089,"Licking County, Ohio",4,722330
+39091,"Logan County, Ohio",4,722330
+39109,"Miami County, Ohio",4,722330
+39139,"Richland County, Ohio",4,722330
+40027,"Cleveland County, Oklahoma",4,722330
+40037,"Creek County, Oklahoma",4,722330
+40047,"Garfield County, Oklahoma",4,722330
+40079,"Le Flore County, Oklahoma",4,722330
+40123,"Pontotoc County, Oklahoma",4,722330
+40139,"Texas County, Oklahoma",4,722330
+41009,"Columbia County, Oregon",4,722330
+41019,"Douglas County, Oregon",4,722330
+41027,"Hood River County, Oregon",4,722330
+41057,"Tillamook County, Oregon",4,722330
+42127,"Wayne County, Pennsylvania",4,722330
+45053,"Jasper County, South Carolina",4,722330
+45085,"Sumter County, South Carolina",4,722330
+46011,"Brookings County, South Dakota",4,722330
+46083,"Lincoln County, South Dakota",4,722330
+47009,"Blount County, Tennessee",4,722330
+47019,"Carter County, Tennessee",4,722330
+47113,"Madison County, Tennessee",4,722330
+47119,"Maury County, Tennessee",4,722330
+48031,"Blanco County, Texas",4,722330
+48067,"Cass County, Texas",4,722330
+48171,"Gillespie County, Texas",4,722330
+48181,"Grayson County, Texas",4,722330
+48245,"Jefferson County, Texas",4,722330
+48277,"Lamar County, Texas",4,722330
+48373,"Polk County, Texas",4,722330
+48441,"Taylor County, Texas",4,722330
+48469,"Victoria County, Texas",4,722330
+49043,"Summit County, Utah",4,722330
+49051,"Wasatch County, Utah",4,722330
+50003,"Bennington County, Vermont",4,722330
+50021,"Rutland County, Vermont",4,722330
+50023,"Washington County, Vermont",4,722330
+51031,"Campbell County, Virginia",4,722330
+51121,"Montgomery County, Virginia",4,722330
+51131,"Northampton County, Virginia",4,722330
+51177,"Spotsylvania County, Virginia",4,722330
+51510,"Alexandria city, Virginia",4,722330
+51660,"Harrisonburg city, Virginia",4,722330
+51683,"Manassas city, Virginia",4,722330
+51740,"Portsmouth city, Virginia",4,722330
+53027,"Grays Harbor County, Washington",4,722330
+54003,"Berkeley County, West Virginia",4,722330
+54061,"Monongalia County, West Virginia",4,722330
+55009,"Brown County, Wisconsin",4,722330
+55035,"Eau Claire County, Wisconsin",4,722330
+55117,"Sheboygan County, Wisconsin",4,722330
+55127,"Walworth County, Wisconsin",4,722330
+55131,"Washington County, Wisconsin",4,722330
+66070,"Dededo Municipality, Guam",4,722330
+72011,"Añasco Municipio, Puerto Rico",4,722330
+72013,"Arecibo Municipio, Puerto Rico",4,722330
+72017,"Barceloneta Municipio, Puerto Rico",4,722330
+72019,"Barranquitas Municipio, Puerto Rico",4,722330
+72027,"Camuy Municipio, Puerto Rico",4,722330
+72043,"Coamo Municipio, Puerto Rico",4,722330
+72097,"Mayagüez Municipio, Puerto Rico",4,722330
+01009,"Blount County, Alabama",3,722330
+01077,"Lauderdale County, Alabama",3,722330
+01081,"Lee County, Alabama",3,722330
+05029,"Conway County, Arkansas",3,722330
+05035,"Crittenden County, Arkansas",3,722330
+05037,"Cross County, Arkansas",3,722330
+05053,"Grant County, Arkansas",3,722330
+05075,"Lawrence County, Arkansas",3,722330
+06021,"Glenn County, California",3,722330
+06041,"Marin County, California",3,722330
+06045,"Mendocino County, California",3,722330
+06069,"San Benito County, California",3,722330
+06089,"Shasta County, California",3,722330
+06109,"Tuolumne County, California",3,722330
+08007,"Archuleta County, Colorado",3,722330
+08014,"Broomfield County, Colorado",3,722330
+08037,"Eagle County, Colorado",3,722330
+08081,"Moffat County, Colorado",3,722330
+08107,"Routt County, Colorado",3,722330
+12023,"Columbia County, Florida",3,722330
+12045,"Gulf County, Florida",3,722330
+12051,"Hendry County, Florida",3,722330
+12067,"Lafayette County, Florida",3,722330
+12075,"Levy County, Florida",3,722330
+12107,"Putnam County, Florida",3,722330
+13097,"Douglas County, Georgia",3,722330
+13175,"Laurens County, Georgia",3,722330
+13245,"Richmond County, Georgia",3,722330
+13285,"Troup County, Georgia",3,722330
+16011,"Bingham County, Idaho",3,722330
+16041,"Franklin County, Idaho",3,722330
+16053,"Jerome County, Idaho",3,722330
+16075,"Payette County, Idaho",3,722330
+17037,"DeKalb County, Illinois",3,722330
+17093,"Kendall County, Illinois",3,722330
+17137,"Morgan County, Illinois",3,722330
+17143,"Peoria County, Illinois",3,722330
+17161,"Rock Island County, Illinois",3,722330
+17179,"Tazewell County, Illinois",3,722330
+17201,"Winnebago County, Illinois",3,722330
+18019,"Clark County, Indiana",3,722330
+18167,"Vigo County, Indiana",3,722330
+19013,"Black Hawk County, Iowa",3,722330
+19103,"Johnson County, Iowa",3,722330
+19139,"Muscatine County, Iowa",3,722330
+20099,"Labette County, Kansas",3,722330
+20103,"Leavenworth County, Kansas",3,722330
+20149,"Pottawatomie County, Kansas",3,722330
+20175,"Seward County, Kansas",3,722330
+21047,"Christian County, Kentucky",3,722330
+21227,"Warren County, Kentucky",3,722330
+22061,"Lincoln Parish, Louisiana",3,722330
+22063,"Livingston Parish, Louisiana",3,722330
+23001,"Androscoggin County, Maine",3,722330
+23003,"Aroostook County, Maine",3,722330
+23013,"Knox County, Maine",3,722330
+23025,"Somerset County, Maine",3,722330
+23027,"Waldo County, Maine",3,722330
+24011,"Caroline County, Maryland",3,722330
+24037,"St. Mary's County, Maryland",3,722330
+26003,"Alger County, Michigan",3,722330
+26009,"Antrim County, Michigan",3,722330
+26077,"Kalamazoo County, Michigan",3,722330
+26121,"Muskegon County, Michigan",3,722330
+26147,"St. Clair County, Michigan",3,722330
+27025,"Chisago County, Minnesota",3,722330
+27049,"Goodhue County, Minnesota",3,722330
+27061,"Itasca County, Minnesota",3,722330
+27103,"Nicollet County, Minnesota",3,722330
+27111,"Otter Tail County, Minnesota",3,722330
+28115,"Pontotoc County, Mississippi",3,722330
+29009,"Barry County, Missouri",3,722330
+29037,"Cass County, Missouri",3,722330
+29165,"Platte County, Missouri",3,722330
+29169,"Pulaski County, Missouri",3,722330
+29187,"St. Francois County, Missouri",3,722330
+30001,"Beaverhead County, Montana",3,722330
+30013,"Cascade County, Montana",3,722330
+31079,"Hall County, Nebraska",3,722330
+31155,"Saunders County, Nebraska",3,722330
+32019,"Lyon County, Nevada",3,722330
+33001,"Belknap County, New Hampshire",3,722330
+34015,"Gloucester County, New Jersey",3,722330
+35043,"Sandoval County, New Mexico",3,722330
+35055,"Taos County, New Mexico",3,722330
+36007,"Broome County, New York",3,722330
+36011,"Cayuga County, New York",3,722330
+36015,"Chemung County, New York",3,722330
+36045,"Jefferson County, New York",3,722330
+36095,"Schoharie County, New York",3,722330
+37001,"Alamance County, North Carolina",3,722330
+37053,"Currituck County, North Carolina",3,722330
+37055,"Dare County, North Carolina",3,722330
+37077,"Granville County, North Carolina",3,722330
+37085,"Harnett County, North Carolina",3,722330
+37105,"Lee County, North Carolina",3,722330
+37113,"Macon County, North Carolina",3,722330
+37151,"Randolph County, North Carolina",3,722330
+37155,"Robeson County, North Carolina",3,722330
+37195,"Wilson County, North Carolina",3,722330
+39003,"Allen County, Ohio",3,722330
+39025,"Clermont County, Ohio",3,722330
+39055,"Geauga County, Ohio",3,722330
+39057,"Greene County, Ohio",3,722330
+39063,"Hancock County, Ohio",3,722330
+39075,"Holmes County, Ohio",3,722330
+39143,"Sandusky County, Ohio",3,722330
+39173,"Wood County, Ohio",3,722330
+40009,"Beckham County, Oklahoma",3,722330
+40039,"Custer County, Oklahoma",3,722330
+40089,"McCurtain County, Oklahoma",3,722330
+40101,"Muskogee County, Oklahoma",3,722330
+40137,"Stephens County, Oklahoma",3,722330
+40145,"Wagoner County, Oklahoma",3,722330
+41013,"Crook County, Oregon",3,722330
+42019,"Butler County, Pennsylvania",3,722330
+42055,"Franklin County, Pennsylvania",3,722330
+42069,"Lackawanna County, Pennsylvania",3,722330
+42087,"Mifflin County, Pennsylvania",3,722330
+42125,"Washington County, Pennsylvania",3,722330
+45003,"Aiken County, South Carolina",3,722330
+45041,"Florence County, South Carolina",3,722330
+45073,"Oconee County, South Carolina",3,722330
+45077,"Pickens County, South Carolina",3,722330
+47051,"Franklin County, Tennessee",3,722330
+47053,"Gibson County, Tennessee",3,722330
+47059,"Greene County, Tennessee",3,722330
+47131,"Obion County, Tennessee",3,722330
+47141,"Putnam County, Tennessee",3,722330
+47177,"Warren County, Tennessee",3,722330
+48007,"Aransas County, Texas",3,722330
+48059,"Callahan County, Texas",3,722330
+48135,"Ector County, Texas",3,722330
+48147,"Fannin County, Texas",3,722330
+48203,"Harrison County, Texas",3,722330
+48257,"Kaufman County, Texas",3,722330
+48323,"Maverick County, Texas",3,722330
+48343,"Morris County, Texas",3,722330
+48377,"Presidio County, Texas",3,722330
+48425,"Somervell County, Texas",3,722330
+48465,"Val Verde County, Texas",3,722330
+49003,"Box Elder County, Utah",3,722330
+49041,"Sevier County, Utah",3,722330
+49045,"Tooele County, Utah",3,722330
+49047,"Uintah County, Utah",3,722330
+49055,"Wayne County, Utah",3,722330
+50001,"Addison County, Vermont",3,722330
+50015,"Lamoille County, Vermont",3,722330
+50019,"Orleans County, Vermont",3,722330
+50025,"Windham County, Vermont",3,722330
+51011,"Appomattox County, Virginia",3,722330
+51033,"Caroline County, Virginia",3,722330
+51063,"Floyd County, Virginia",3,722330
+51093,"Isle of Wight County, Virginia",3,722330
+51095,"James City County, Virginia",3,722330
+51109,"Louisa County, Virginia",3,722330
+51113,"Madison County, Virginia",3,722330
+51117,"Mecklenburg County, Virginia",3,722330
+51161,"Roanoke County, Virginia",3,722330
+51171,"Shenandoah County, Virginia",3,722330
+51179,"Stafford County, Virginia",3,722330
+51680,"Lynchburg city, Virginia",3,722330
+51770,"Roanoke city, Virginia",3,722330
+51800,"Suffolk city, Virginia",3,722330
+51830,"Williamsburg city, Virginia",3,722330
+53025,"Grant County, Washington",3,722330
+53029,"Island County, Washington",3,722330
+53045,"Mason County, Washington",3,722330
+53049,"Pacific County, Washington",3,722330
+53075,"Whitman County, Washington",3,722330
+54011,"Cabell County, West Virginia",3,722330
+54025,"Greenbrier County, West Virginia",3,722330
+54039,"Kanawha County, West Virginia",3,722330
+55029,"Door County, Wisconsin",3,722330
+55101,"Racine County, Wisconsin",3,722330
+55109,"St. Croix County, Wisconsin",3,722330
+56039,"Teton County, Wyoming",3,722330
+56041,"Uinta County, Wyoming",3,722330
+66075,"Hagåtña Municipality, Guam",3,722330
+72005,"Aguadilla Municipio, Puerto Rico",3,722330
+72063,"Gurabo Municipio, Puerto Rico",3,722330
+72065,"Hatillo Municipio, Puerto Rico",3,722330
+72105,"Naranjito Municipio, Puerto Rico",3,722330
+72135,"Toa Alta Municipio, Puerto Rico",3,722330
+72153,"Yauco Municipio, Puerto Rico",3,722330
